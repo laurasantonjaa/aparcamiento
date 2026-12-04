@@ -1,0 +1,69 @@
+{
+  "semillas_validacion": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004
+  ],
+  "curvas": {
+    "Semilla 7 \u00b7 red 128\u00d7128 \u00b7 \u03b3 = 0.95": [
+      {
+        "paso": 0,
+        "retorno_medio": -48.420424956075266,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 10240,
+        "retorno_medio": -46.2687523780246,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 20480,
+        "retorno_medio": -22.38820659068695,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 30720,
+        "retorno_medio": -21.55177921019885,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 40960,
+        "retorno_medio": -15.838995164376053,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 51200,
+        "retorno_medio": -14.893382870830639,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 60000,
+        "retorno_medio": -13.928231125888706,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": true
+      }
+    ]
+  }
+}

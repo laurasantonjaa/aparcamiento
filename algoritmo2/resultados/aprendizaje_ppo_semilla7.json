@@ -1,0 +1,55 @@
+{
+  "semillas_validacion": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004
+  ],
+  "curvas": {
+    "Semilla 7 \u00b7 \u03b3 = 0.95": [
+      {
+        "paso": 0,
+        "retorno_medio": -50.57856467663207,
+        "exitos": 0,
+        "episodios": 5
+      },
+      {
+        "paso": 10240,
+        "retorno_medio": -49.99254151446827,
+        "exitos": 0,
+        "episodios": 5
+      },
+      {
+        "paso": 20480,
+        "retorno_medio": -28.582936793049942,
+        "exitos": 0,
+        "episodios": 5
+      },
+      {
+        "paso": 30720,
+        "retorno_medio": -19.954300905636472,
+        "exitos": 0,
+        "episodios": 5
+      },
+      {
+        "paso": 40960,
+        "retorno_medio": -19.470543480399918,
+        "exitos": 0,
+        "episodios": 5
+      },
+      {
+        "paso": 51200,
+        "retorno_medio": -15.506280494790214,
+        "exitos": 0,
+        "episodios": 5
+      },
+      {
+        "paso": 60000,
+        "retorno_medio": -14.173930770375602,
+        "exitos": 0,
+        "episodios": 5
+      }
+    ]
+  }
+}

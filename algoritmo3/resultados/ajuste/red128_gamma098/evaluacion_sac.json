@@ -1,0 +1,79 @@
+{
+  "modelo": "algoritmo3\\resultados\\ajuste\\red128_gamma098\\sac_her_mejor.zip",
+  "exitos": 8,
+  "choques": 2,
+  "agotados": 0,
+  "retorno_medio": -8.286488894657538,
+  "episodios": [
+    {
+      "semilla": 1000,
+      "pasos": 28,
+      "retorno": -7.9469942210740125,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "semilla": 1001,
+      "pasos": 21,
+      "retorno": -10.790563256547738,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "semilla": 1002,
+      "pasos": 20,
+      "retorno": -11.313600732525318,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "semilla": 1003,
+      "pasos": 22,
+      "retorno": -8.079794595118516,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "semilla": 1004,
+      "pasos": 29,
+      "retorno": -8.427894643730724,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "semilla": 1005,
+      "pasos": 19,
+      "retorno": -7.555536269085773,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "semilla": 1006,
+      "pasos": 14,
+      "retorno": -3.4990285541965447,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "semilla": 1007,
+      "pasos": 23,
+      "retorno": -5.821663642461797,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "semilla": 1008,
+      "pasos": 24,
+      "retorno": -10.346591464662167,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "semilla": 1009,
+      "pasos": 24,
+      "retorno": -9.083221567172778,
+      "exito": true,
+      "choque": false
+    }
+  ]
+}

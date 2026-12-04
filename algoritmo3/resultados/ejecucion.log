@@ -1,0 +1,97 @@
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+SAC + HER | cpu | 50000 pasos
+Traceback (most recent call last):
+  File "C:\Users\Lauu\Desktop\CDEIA\3er_curso\iia\trabajo\prueba_aparcamiento\algoritmo3\sac_train.py", line 101, in <module>
+    main()
+  File "C:\Users\Lauu\Desktop\CDEIA\3er_curso\iia\trabajo\prueba_aparcamiento\algoritmo3\sac_train.py", line 83, in main
+    modelo.learn(PASOS_ENTRENAMIENTO, callback=seguimiento)
+  File "C:\Users\Lauu\Desktop\CDEIA\3er_curso\iia\trabajo\prueba_aparcamiento\.venv\Lib\site-packages\stable_baselines3\sac\sac.py", line 316, in learn
+    return super().learn(
+           ^^^^^^^^^^^^^^
+  File "C:\Users\Lauu\Desktop\CDEIA\3er_curso\iia\trabajo\prueba_aparcamiento\.venv\Lib\site-packages\stable_baselines3\common\off_policy_algorithm.py", line 366, in learn
+    self.train(batch_size=self.batch_size, gradient_steps=gradient_steps)
+  File "C:\Users\Lauu\Desktop\CDEIA\3er_curso\iia\trabajo\prueba_aparcamiento\.venv\Lib\site-packages\stable_baselines3\sac\sac.py", line 221, in train
+    replay_data = self.replay_buffer.sample(batch_size, env=self._vec_normalize_env)  # type: ignore[union-attr]
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lauu\Desktop\CDEIA\3er_curso\iia\trabajo\prueba_aparcamiento\.venv\Lib\site-packages\stable_baselines3\her\her_replay_buffer.py", line 198, in sample
+    raise RuntimeError(
+RuntimeError: Unable to sample before the end of the first episode. We recommend choosing a value for learning_starts that is greater than the maximum number of timesteps in the environment.
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+SAC + HER | cpu | 50000 pasos
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 61.5     |
+|    ep_rew_mean     | -34.2    |
+|    success_rate    | 0        |
+| time/              |          |
+|    episodes        | 4        |
+|    fps             | 9        |
+|    time_elapsed    | 25       |
+|    total_timesteps | 246      |
+| train/             |          |
+|    actor_loss      | -5.4     |
+|    critic_loss     | 0.288    |
+|    ent_coef        | 0.866    |
+|    ent_coef_loss   | -0.479   |
+|    learning_rate   | 0.001    |
+|    n_updates       | 145      |
+---------------------------------
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 54.9     |
+|    ep_rew_mean     | -32.4    |
+|    success_rate    | 0        |
+| time/              |          |
+|    episodes        | 8        |
+|    fps             | 7        |
+|    time_elapsed    | 57       |
+|    total_timesteps | 439      |
+| train/             |          |
+|    actor_loss      | -8.5     |
+|    critic_loss     | 0.13     |
+|    ent_coef        | 0.716    |
+|    ent_coef_loss   | -1.07    |
+|    learning_rate   | 0.001    |
+|    n_updates       | 338      |
+---------------------------------
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 59.3     |
+|    ep_rew_mean     | -33.9    |
+|    success_rate    | 0        |
+| time/              |          |
+|    episodes        | 12       |
+|    fps             | 6        |
+|    time_elapsed    | 106      |
+|    total_timesteps | 712      |
+| train/             |          |
+|    actor_loss      | -9.1     |
+|    critic_loss     | 0.138    |
+|    ent_coef        | 0.551    |
+|    ent_coef_loss   | -1.82    |
+|    learning_rate   | 0.001    |
+|    n_updates       | 611      |
+---------------------------------
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 52.8     |
+|    ep_rew_mean     | -30.4    |
+|    success_rate    | 0        |
+| time/              |          |
+|    episodes        | 16       |
+|    fps             | 6        |
+|    time_elapsed    | 130      |
+|    total_timesteps | 845      |
+| train/             |          |
+|    actor_loss      | -8.75    |
+|    critic_loss     | 0.85     |
+|    ent_coef        | 0.485    |
+|    ent_coef_loss   | -2.22    |
+|    learning_rate   | 0.001    |
+|    n_updates       | 744      |
+---------------------------------
+SAC + HER | 1000/50000 pasos | 0:02:39 transcurridos | éxitos 0/17

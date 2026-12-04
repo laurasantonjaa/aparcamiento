@@ -1,0 +1,79 @@
+{
+  "modelo": "prueba_aparcamiento\\algoritmo2\\resultados\\piloto\\ppo_semilla7.pt",
+  "aleatorio": {
+    "retorno_medio": -31.530351040388922,
+    "exitos": 0,
+    "choques": 5,
+    "episodios": [
+      {
+        "semilla": 1000,
+        "retorno": -40.188157198589536,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 1001,
+        "retorno": -17.863073412389028,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 1002,
+        "retorno": -23.87904379989962,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 1003,
+        "retorno": -49.61367541140083,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 1004,
+        "retorno": -26.1078053796656,
+        "exito": false,
+        "choque": true
+      }
+    ]
+  },
+  "ppo": {
+    "retorno_medio": -28.55264918862138,
+    "exitos": 0,
+    "choques": 5,
+    "episodios": [
+      {
+        "semilla": 1000,
+        "retorno": -24.80385996674157,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 1001,
+        "retorno": -29.59792924490304,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 1002,
+        "retorno": -28.603983936340192,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 1003,
+        "retorno": -28.400499477988816,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 1004,
+        "retorno": -31.356973317133292,
+        "exito": false,
+        "choque": true
+      }
+    ]
+  },
+  "pasos": 4096,
+  "semilla_entrenamiento": 7
+}

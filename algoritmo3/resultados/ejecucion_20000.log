@@ -1,0 +1,78 @@
+Using cpu device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+SAC + HER | cpu | 20000 pasos
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 64.5     |
+|    ep_rew_mean     | -33.2    |
+|    success_rate    | 0        |
+| time/              |          |
+|    episodes        | 4        |
+|    fps             | 9        |
+|    time_elapsed    | 27       |
+|    total_timesteps | 258      |
+| train/             |          |
+|    actor_loss      | -6.49    |
+|    critic_loss     | 0.0806   |
+|    ent_coef        | 0.856    |
+|    ent_coef_loss   | -0.521   |
+|    learning_rate   | 0.001    |
+|    n_updates       | 157      |
+---------------------------------
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 79.8     |
+|    ep_rew_mean     | -39.9    |
+|    success_rate    | 0        |
+| time/              |          |
+|    episodes        | 8        |
+|    fps             | 6        |
+|    time_elapsed    | 97       |
+|    total_timesteps | 638      |
+| train/             |          |
+|    actor_loss      | -8.48    |
+|    critic_loss     | 0.147    |
+|    ent_coef        | 0.588    |
+|    ent_coef_loss   | -1.72    |
+|    learning_rate   | 0.001    |
+|    n_updates       | 537      |
+---------------------------------
+SAC + HER | 1000/20000 pasos | 0:02:45 transcurridos | éxitos 0/9
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 98       |
+|    ep_rew_mean     | -49.5    |
+|    success_rate    | 0        |
+| time/              |          |
+|    episodes        | 12       |
+|    fps             | 5        |
+|    time_elapsed    | 200      |
+|    total_timesteps | 1176     |
+| train/             |          |
+|    actor_loss      | -5.1     |
+|    critic_loss     | 0.0682   |
+|    ent_coef        | 0.346    |
+|    ent_coef_loss   | -3.41    |
+|    learning_rate   | 0.001    |
+|    n_updates       | 1075     |
+---------------------------------
+SAC + HER | 2000/20000 pasos | 0:06:06 transcurridos | éxitos 0/14
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 159      |
+|    ep_rew_mean     | -77.3    |
+|    success_rate    | 0        |
+| time/              |          |
+|    episodes        | 16       |
+|    fps             | 5        |
+|    time_elapsed    | 471      |
+|    total_timesteps | 2541     |
+| train/             |          |
+|    actor_loss      | 1.57     |
+|    critic_loss     | 0.016    |
+|    ent_coef        | 0.0921   |
+|    ent_coef_loss   | -6.97    |
+|    learning_rate   | 0.001    |
+|    n_updates       | 2440     |
+---------------------------------
