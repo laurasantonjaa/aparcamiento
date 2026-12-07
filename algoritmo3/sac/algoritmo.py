@@ -2,7 +2,6 @@
 
 import gymnasium as gym
 import highway_env
-from stable_baselines3 import SAC, HerReplayBuffer
 
 
 PASOS_ENTRENAMIENTO = 50_000
@@ -17,6 +16,8 @@ def crear_entorno(render_mode=None):
 def crear_modelo(env, *, batch_size=MINILOTE_CUADERNO, semilla=None,
                 capas=(512, 512, 512), tasa=1e-3, gamma=0.95, tau=0.05,
                 entropia_inicial=1.0):
+    from stable_baselines3 import SAC, HerReplayBuffer
+
     return SAC(
         "MultiInputPolicy",
         env,
