@@ -22,6 +22,6 @@ __pycache__/
 !/algoritmo3/resultados/sac_propio_semilla17/
 !/algoritmo3/resultados/sac_sin_her_semilla17/
 
-/algoritmo3/sb3_sac/resultados/
+/algoritmo3/sb3_sac/
 /resultados/*
 !/resultados/comparacion_600000/

@@ -35,8 +35,6 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-La variante histórica de SAC con Stable-Baselines3 requiere además `stable-baselines3==2.9.2`.
-
 ## Ejecutar los algoritmos
 
 Cada algoritmo tiene su propio archivo `config/general_parameters.yaml`. Allí se configuran el presupuesto de pasos, las semillas, los hiperparámetros, los escenarios de validación y test, y la carpeta de salida. Las rutas del YAML son relativas a la carpeta del algoritmo.
@@ -101,7 +99,7 @@ También hay accesos de entrenamiento, test y demostraciones en «Ejecutar y dep
 ```text
 algoritmo1/          # DQN, configuración y resultados de referencia
 algoritmo2/          # PPO, configuración y resultados de referencia
-algoritmo3/          # SAC con HER, barrido y variante histórica de SB3
+algoritmo3/          # SAC con HER, configuración, barrido y resultados
 comun/               # Entorno, experimentos, gráficas y progreso
 demostraciones/      # Control aleatorio y manual
 resultados/          # Comparaciones conjuntas
