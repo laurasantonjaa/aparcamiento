@@ -10,13 +10,11 @@ __pycache__/
 /algoritmo2/resultados/*
 !/algoritmo2/resultados/comparacion_600000/
 !/algoritmo2/resultados/comparacion_duracion_semilla17/
-/algoritmo2/resultados/comparacion_duracion_semilla17/100s/*
-!/algoritmo2/resultados/comparacion_duracion_semilla17/100s/ppo_semilla17_mejor.pt
-!/algoritmo2/resultados/comparacion_duracion_semilla17/100s/aprendizaje_ppo_semilla17.json
-!/algoritmo2/resultados/ppo_juanjo_semilla17/
-/algoritmo2/resultados/ppo_juanjo_semilla17/*
-!/algoritmo2/resultados/ppo_juanjo_semilla17/ppo_semilla17_mejor.pt
-!/algoritmo2/resultados/ppo_juanjo_semilla17/aprendizaje_ppo_semilla17.json
+/algoritmo2/resultados/comparacion_duracion_semilla17/*
+!/algoritmo2/resultados/comparacion_duracion_semilla17/evaluacion_20s.json
+!/algoritmo2/resultados/comparacion_duracion_semilla17/evaluacion_20s.png
+!/algoritmo2/resultados/comparacion_duracion_semilla17/evaluacion_100s.json
+!/algoritmo2/resultados/comparacion_duracion_semilla17/evaluacion_100s.png
 
 /algoritmo3/resultados/*
 !/algoritmo3/resultados/comparacion_600000/

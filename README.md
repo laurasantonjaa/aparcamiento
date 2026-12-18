@@ -113,7 +113,7 @@ requirements.txt
 
 - [Comparación DQN](algoritmo1/resultados/comparacion_600000), [PPO](algoritmo2/resultados/comparacion_600000) y [SAC](algoritmo3/resultados/comparacion_600000), con las redes y las métricas de las tres semillas.
 - [Barrido SAC](algoritmo3/resultados/barrido_40000), con los 27 historiales de las nueve configuraciones y tres semillas.
-- [Duración de los episodios PPO](algoritmo2/resultados/comparacion_duracion_semilla17), junto con el [modelo de 20 segundos](algoritmo2/resultados/ppo_juanjo_semilla17) empleado en esa prueba.
+- [Duración de los episodios PPO](algoritmo2/resultados/comparacion_duracion_semilla17), con los informes y las gráficas de los test de 20 y 100 segundos.
 - [SAC con HER](algoritmo3/resultados/sac_propio_semilla17) y [sin HER](algoritmo3/resultados/sac_sin_her_semilla17), en la prueba de 40.000 pasos y semilla 17.
 - [Comparación entre los mejores modelos y los del último paso](resultados/comparacion_600000/comparacion_checkpoint_final.csv).
 

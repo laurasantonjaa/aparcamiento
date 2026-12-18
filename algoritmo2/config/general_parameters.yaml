@@ -1,5 +1,5 @@
 # Rutas relativas a algoritmo2/.
-# Referencia: ppo_juanjo_semilla17, 18/20 en el test.
+# Prueba preliminar de 20 segundos: resultados/comparacion_duracion_semilla17/evaluacion_20s.json.
 entrenamiento:
   salida: resultados/comparacion_600000
   semillas: [7, 17, 27]
