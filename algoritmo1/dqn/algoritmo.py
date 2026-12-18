@@ -3,31 +3,21 @@
 import random
 from collections import deque
 from copy import deepcopy
-from pathlib import Path
 
 import numpy as np
 import torch
 from torch import nn
 from torch.nn import functional as F
 
-from entorno import crear_entorno, vector_estado
-from graficas import PASOS_ENTRE_VALIDACIONES
+import comun.entorno as entorno
 
-
-RUTA_MODELO = Path(__file__).resolve().parents[1] / "resultados" / "dqn.pt"
-PENALIZACION_CHOQUE = -10
-FRECUENCIA_RED_OBJETIVO = 128
-SEMILLAS_ENTRENAMIENTO = (7,17,27)
-ESTADO_RELATIVO = False
-RUTA_RESULTADOS = RUTA_MODELO.parent / (
-    "dqn_estado_relativo" if ESTADO_RELATIVO else "dqn_tres_semillas"
-)
 
 
 def vector_estado_dqn(obs, estado_relativo):
-    """Añade las diferencias de posición y orientación en los ejes del coche."""
-    estado = vector_estado(obs)
+    """Si estado relativo es True, añade las diferencias de posición y orientación en los ejes del coche."""
+    estado = entorno.vector_estado(obs)
     if not estado_relativo:
+        # Devolvería 12 elementos
         return estado
 
     dx, dy = estado[6:8] - estado[:2]
@@ -39,23 +29,30 @@ def vector_estado_dqn(obs, estado_relativo):
         cos_coche * cos_plaza + sin_coche * sin_plaza,
         cos_coche * sin_plaza - sin_coche * cos_plaza,
     )
+    # Devolvería 16 elementos
     return np.concatenate((estado, relativo), dtype=np.float32)
 
 
 def crear_red(num_entradas, num_acciones, capas_intermedias):
-    """Crea la red que estima un valor Q por acción."""
+    """
+    Crea la red que estima un valor Q por acción.
+    Recibe 12 o 16 números según estado relativo y devuelve 9 valores Q.
+    """
+    # Comprobamos que el parámetro de capas intermedias sea entero.
     if isinstance(capas_intermedias, int):
         capas_intermedias = (capas_intermedias,)
 
+    # Para cada capa intermedia, añadimos una capa lineal seguida de ReLU.
     capas = []
     for unidades in capas_intermedias:
         capas.append(nn.Linear(num_entradas, unidades))
         # ReLU convierte en cero los valores negativos de la capa intermedia.
         capas.append(nn.ReLU())
+        # Para que la siguiente capa reciba tantos valores como la anterior produzca.
         num_entradas = unidades
     # La última capa da un valor Q por acción, que también puede ser negativo.
     capas.append(nn.Linear(num_entradas, num_acciones))
-    return nn.Sequential(*capas)
+    return nn.Sequential(*capas) # Reúne todas las capas y las aplica en orden.
 
 
 @torch.no_grad()
@@ -69,7 +66,7 @@ def accion_voraz(red, estado):
 
 def actualizar(red, objetivo, optimizador, lote, gamma):
     """Ajusta la red principal con un lote de experiencias y devuelve la pérdida."""
-    # Agrupamos los datos del lote por tipo: estados, acciones, recompensas, etc.
+    # Agrupamos los datos de los lotes por tipo: estados, acciones, recompensas, etc.
     estados, acciones, recompensas, siguientes, terminales = zip(*lote)
     # Colocamos los estados anteriores a la acción en una tabla con una fila por experiencia.
     estados = torch.from_numpy(np.stack(estados))
@@ -92,20 +89,22 @@ def actualizar(red, objetivo, optimizador, lote, gamma):
     perdida = F.mse_loss(elegidos, esperado)
     optimizador.zero_grad()
     perdida.backward()
-    optimizador.step()
+    optimizador.step() # Ajustamos los pesos
     return perdida.item()
 
 
-def entrenar(params, *, al_validar=None):
+def entrenar(params, *, al_validar=None, al_progresar=None):
     """Entrena el DQN y devuelve la red, el número de ajustes y la última pérdida."""
+    # Obtenemos los ajustes del entrenamiento.
     pasos = params["pasos"]
     semilla = params["semilla"]
     estado_relativo = params.get("estado_relativo", False)
     epsilon_inicial = params["epsilon_inicial"]
     epsilon_final = params["epsilon_final"]
+    # Creamos el generador que se usa para explorar.
     rng = random.Random(semilla)
     torch.manual_seed(semilla)
-    # Cuando la memoria se llena, cada experiencia nueva desplaza a la más antigua.
+    # Cuando la memoria de experiencias se llena, cada nueva desplaza a la más antigua.
     memoria = deque(maxlen=params["tam_memoria"])
     tam_lote = params["tam_lote"]
     actualizaciones = 0
@@ -113,10 +112,11 @@ def entrenar(params, *, al_validar=None):
     episodios = 0
     exitos = 0
 
-    # Abrimos el entorno de aparcamiento (parking-v0).
-    with crear_entorno() as env:
+    # Preparamos el simulador y las redes.
+    with entorno.crear_entorno() as env:
+        # Fijamos la penalización por choque
         env.unwrapped.config["collision_reward"] = params["penalizacion_choque"]
-        # Iniciamos el primer episodio.
+        # Iniciamos el primer episodio y devolvemos la observación inicial.
         obs, _ = env.reset(seed=semilla)
         # Preparamos el estado y consultamos cuántas acciones hay.
         estado = vector_estado_dqn(obs, estado_relativo)
@@ -129,7 +129,7 @@ def entrenar(params, *, al_validar=None):
         if al_validar is not None:
             al_validar(0, red)
 
-        # Cada repetición es una decisión del coche.
+        # Empezamos a entrenar (cada repetición es una decisión del coche).
         for paso in range(1, pasos + 1):
             # Reducimos la exploración linealmente durante el entrenamiento.
             progreso = (paso - 1) / max(1, pasos - 1)
@@ -157,33 +157,28 @@ def entrenar(params, *, al_validar=None):
             # Si el episodio acaba, preparamos el estado inicial del siguiente.
             if terminado or truncado:
                 episodios += 1
-                exitos += int(info["is_success"])
-                obs, _ = env.reset()
+                exitos += int(info["is_success"] and not info["crashed"])
+                obs, _ = env.reset() # empieza un nuevo intento (episodio)
                 siguiente = vector_estado_dqn(obs, estado_relativo)
             estado = siguiente
 
-            validar = al_validar is not None and (paso % PASOS_ENTRE_VALIDACIONES == 0 or paso == pasos)
-            if paso == 1 or paso % 100 == 0 or validar or paso == pasos:
-                completos = 30 * paso // pasos
-                barra = "#" * completos + "-" * (30 - completos)
-                # Volvemos al inicio de la línea para actualizar la misma barra.
-                print(
-                    f"\rEntrenamiento [{barra}] {paso}/{pasos} pasos ({paso / pasos:4.0%})"
-                    f" | aparcados = {exitos}/{episodios}",
-                    end="\n" if validar or paso == pasos else "",
-                    flush=True,
-                )
+            # Ajustamos la validación y el progreso.
+            validar = al_validar is not None and (paso % params["validar_cada"] == 0 or paso == pasos)
+            if al_progresar is not None and (paso == 1 or paso % 2048 == 0 or validar or paso == pasos):
+                al_progresar(paso, exitos, episodios, validar or paso == pasos)
             if validar:
                 al_validar(paso, red)
 
     return red, actualizaciones, perdida
 
 
-def evaluar(politica, semillas, diagnostico=False, *, estado_relativo=False):
-    """Cada política recibe los mismos escenarios y se ejecuta sin aprendizaje."""
+def evaluar(politica, semillas, diagnostico=False, *, estado_relativo=False,
+            penalizacion_choque, detalle=False, vista=None):
+    """Mide cómo se comporta una política en una serie de intentos de aparcamiento en los mismos escenarios."""
     resultados = []
-    with crear_entorno() as env:
-        env.unwrapped.config["collision_reward"] = PENALIZACION_CHOQUE
+    con_vista = vista is not None and vista.activa
+    with entorno.crear_entorno("rgb_array", offscreen_rendering=True) if con_vista else entorno.crear_entorno() as env:
+        env.unwrapped.config["collision_reward"] = penalizacion_choque
         # Hacemos un episodio por semilla para repetir los escenarios iniciales con cada agente.
         for semilla in semillas:
             obs, _ = env.reset(seed=semilla)
@@ -191,6 +186,8 @@ def evaluar(politica, semillas, diagnostico=False, *, estado_relativo=False):
             rng = random.Random(semilla)
             retorno = 0.0
             conteo = [0] * env.action_space.n
+            if con_vista:
+                vista.mostrar(env)
             terminado = truncado = False
             # Movemos el coche hasta que acabe el intento.
             while not (terminado or truncado):
@@ -200,16 +197,25 @@ def evaluar(politica, semillas, diagnostico=False, *, estado_relativo=False):
                 conteo[accion] += 1
                 obs, recompensa, terminado, truncado, info = env.step(accion)
                 retorno += recompensa
+                if con_vista:
+                    vista.mostrar(env)
+            choque = bool(info["crashed"])
+            exito = bool(info["is_success"]) and not choque
+            # Si se pidió diagnóstico:
             if diagnostico:
                 frecuente = int(np.argmax(conteo))
-                resultado = "aparcó" if info["is_success"] else "no aparcó"
+                resultado = "aparcó" if exito else "no aparcó"
                 print(
                     f"Semilla {semilla} | {resultado} | retorno = {retorno:.2f} | "
                     f"acción más usada = {frecuente} ({conteo[frecuente]}/{sum(conteo)} pasos)",
                     flush=True,
                 )
-            # Guardamos la suma de recompensas y si el simulador da el aparcamiento por conseguido.
-            resultados.append((retorno, bool(info["is_success"])))
+            # Guardamos la suma de recompensas y si el coche consiguió aparcar sin chocar.
+            if detalle:
+                resultados.append({"semilla": semilla, "pasos": sum(conteo), "retorno": float(retorno),
+                                   "exito": exito, "choque": choque})
+            else:
+                resultados.append((retorno, exito))
     return resultados
 
 
@@ -223,10 +229,11 @@ def politica_dqn(red, estado, rng, num_acciones):
     return accion_voraz(red, estado)
 
 
-def mostrar_episodio(red, semilla, render_mode="human", *, estado_relativo=False):
-    """Muestra una evaluación voraz sin modificar los pesos."""
-    with crear_entorno(render_mode=render_mode) as env:
-        env.unwrapped.config["collision_reward"] = PENALIZACION_CHOQUE
+def mostrar_episodio(red, semilla, render_mode="human", *, estado_relativo=False,
+                     penalizacion_choque):
+    """Reproduce un intento de aparcamiento con una red ya entrenada."""
+    with entorno.crear_entorno(render_mode=render_mode) as env:
+        env.unwrapped.config["collision_reward"] = penalizacion_choque
         # Usamos la semilla para reproducir la situación inicial del episodio.
         obs, _ = env.reset(seed=semilla)
         terminado = truncado = False
@@ -239,6 +246,6 @@ def mostrar_episodio(red, semilla, render_mode="human", *, estado_relativo=False
         # Mostramos el resultado si el simulador llegó al final del episodio.
         if terminado or truncado:
             print(f"Episodio visual | retorno = {retorno:.2f} | "
-                  f"éxito = {bool(info['is_success'])}")
+                  f"éxito = {bool(info['is_success']) and not bool(info['crashed'])}")
 
 

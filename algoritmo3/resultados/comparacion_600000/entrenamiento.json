@@ -1,0 +1,199 @@
+{
+  "configuracion": {
+    "entrenamiento": {
+      "salida": "resultados/comparacion_600000",
+      "semillas": [
+        7,
+        17,
+        27
+      ],
+      "pasos": 600000,
+      "arranque_aleatorio": 500
+    },
+    "sac": {
+      "capas": [
+        128,
+        128,
+        128
+      ],
+      "batch_size": 128,
+      "tasa": 0.001,
+      "gamma": 0.98,
+      "tau": 0.01,
+      "alfa_inicial": 0.01
+    },
+    "her": {
+      "metas_por_original": 4
+    },
+    "validacion": {
+      "cada_pasos": 10240,
+      "semilla_inicial": 2000,
+      "episodios": 5
+    },
+    "test": {
+      "modelo": null,
+      "informe": null,
+      "semilla_inicial": 1000,
+      "episodios": 20,
+      "semilla_aleatorio": null,
+      "ver_episodios": false
+    }
+  },
+  "semillas": [
+    7,
+    17,
+    27
+  ],
+  "entrenamientos": [
+    {
+      "semilla": 7,
+      "modelo": "semilla_7/modelo_mejor.pt",
+      "modelo_final": "semilla_7/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 563200,
+        "exitos": 5,
+        "choques": 0,
+        "agotados": 0,
+        "retorno_medio": -6.428235759727104,
+        "retorno_desviacion": 2.784922788248162,
+        "episodios": [
+          {
+            "semilla": 2000,
+            "pasos": 12,
+            "retorno": -3.41743275910569,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2001,
+            "pasos": 12,
+            "retorno": -2.9147594559152767,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2002,
+            "pasos": 20,
+            "retorno": -7.516149746523538,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2003,
+            "pasos": 20,
+            "retorno": -8.307093254961101,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2004,
+            "pasos": 22,
+            "retorno": -9.985743582129913,
+            "exito": true,
+            "choque": false
+          }
+        ]
+      }
+    },
+    {
+      "semilla": 17,
+      "modelo": "semilla_17/modelo_mejor.pt",
+      "modelo_final": "semilla_17/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 368640,
+        "exitos": 5,
+        "choques": 0,
+        "agotados": 0,
+        "retorno_medio": -6.493104211503777,
+        "retorno_desviacion": 2.769818629692206,
+        "episodios": [
+          {
+            "semilla": 2000,
+            "pasos": 12,
+            "retorno": -3.4081706045999867,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2001,
+            "pasos": 12,
+            "retorno": -2.9371034818847006,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2002,
+            "pasos": 26,
+            "retorno": -7.8327044649581135,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2003,
+            "pasos": 21,
+            "retorno": -8.724892219373615,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2004,
+            "pasos": 22,
+            "retorno": -9.562650286702466,
+            "exito": true,
+            "choque": false
+          }
+        ]
+      }
+    },
+    {
+      "semilla": 27,
+      "modelo": "semilla_27/modelo_mejor.pt",
+      "modelo_final": "semilla_27/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 512000,
+        "exitos": 5,
+        "choques": 0,
+        "agotados": 0,
+        "retorno_medio": -6.453142066400602,
+        "retorno_desviacion": 2.6980831508710805,
+        "episodios": [
+          {
+            "semilla": 2000,
+            "pasos": 13,
+            "retorno": -3.5282611961255186,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2001,
+            "pasos": 13,
+            "retorno": -3.0357604578152557,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2002,
+            "pasos": 20,
+            "retorno": -7.524562719079032,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2003,
+            "pasos": 20,
+            "retorno": -8.338226625656551,
+            "exito": true,
+            "choque": false
+          },
+          {
+            "semilla": 2004,
+            "pasos": 21,
+            "retorno": -9.838899333326648,
+            "exito": true,
+            "choque": false
+          }
+        ]
+      }
+    }
+  ]
+}

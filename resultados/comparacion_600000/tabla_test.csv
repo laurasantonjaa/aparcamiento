@@ -1,0 +1,6 @@
+metodo,modelos_entrenados,episodios_test,aparcamientos,exito_pct,choques,choques_pct,retorno_medio,desviacion_retorno_por_episodio,desviacion_retorno_entre_semillas,tiempo_entrenamiento_segundos,umbral_retorno_validacion,pasos_hasta_umbral
+DQN,3,60,9,15.0,33,55.0,-42.6058,44.7835,2.1457,26310.4,,
+PPO,3,60,53,88.33,2,3.33,-17.9479,20.7868,5.6826,36558.07,,
+SAC propio + HER,3,60,59,98.33,1,1.67,-6.7199,2.0105,0.202,38150.16,,
+Aleatorio discreto,0,20,0,0.0,20,100.0,-44.3459,43.0776,,,,
+Aleatorio continuo,0,20,0,0.0,20,100.0,-45.863,41.7104,,,,

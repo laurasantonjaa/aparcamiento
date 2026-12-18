@@ -1,0 +1,19 @@
+metodo,semilla,seleccion,episodios,aparcamientos,choques,retorno_medio
+DQN,7,mejor_validacion,20,2,11,-40.158640480278834
+DQN,7,ultimo_paso,20,6,7,-37.38966396454276
+DQN,17,mejor_validacion,20,3,13,-43.49428613941317
+DQN,17,ultimo_paso,20,1,19,-14.607480156972395
+DQN,27,mejor_validacion,20,4,9,-44.16456701752434
+DQN,27,ultimo_paso,20,6,9,-33.977629377423774
+PPO,7,mejor_validacion,20,17,1,-16.179246895937286
+PPO,7,ultimo_paso,20,19,0,-13.95682696717151
+PPO,17,mejor_validacion,20,20,0,-13.359916330560875
+PPO,17,ultimo_paso,20,18,0,-19.62144368148046
+PPO,27,mejor_validacion,20,16,1,-24.304533134191033
+PPO,27,ultimo_paso,20,17,1,-19.533466719030947
+SAC con HER,7,mejor_validacion,20,20,0,-6.570157247687318
+SAC con HER,7,ultimo_paso,20,19,1,-6.812112180792618
+SAC con HER,17,mejor_validacion,20,19,1,-6.949668285636494
+SAC con HER,17,ultimo_paso,20,20,0,-6.601696960345991
+SAC con HER,27,mejor_validacion,20,20,0,-6.639929196783082
+SAC con HER,27,ultimo_paso,20,20,0,-6.641906788789583

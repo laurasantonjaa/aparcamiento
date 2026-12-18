@@ -1,0 +1,515 @@
+{
+  "orden": [
+    "gamma",
+    "batch_size"
+  ],
+  "semillas": [
+    7,
+    17,
+    27
+  ],
+  "configuracion_base": {
+    "entrenamiento": {
+      "semillas": [
+        7,
+        17,
+        27
+      ],
+      "pasos": 40000,
+      "arranque_aleatorio": 500
+    },
+    "sac": {
+      "capas": [
+        128,
+        128,
+        128
+      ],
+      "batch_size": 128,
+      "tasa": 0.001,
+      "gamma": 0.98,
+      "tau": 0.01,
+      "alfa_inicial": 0.01
+    },
+    "her": {
+      "metas_por_original": 4
+    },
+    "validacion": {
+      "cada_pasos": 10000,
+      "semilla_inicial": 3000,
+      "episodios": 10
+    }
+  },
+  "pruebas": [
+    {
+      "batch_size": 128,
+      "gamma": 0.95,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_128/semilla_7/entrenamiento.json",
+          "segundos": 1454.4186006999998,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 3,
+            "choques": 5,
+            "retorno_medio": -34.19634809506852,
+            "retorno_desviacion": 47.6906381742026,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_128/semilla_17/entrenamiento.json",
+          "segundos": 928.4942470999667,
+          "validacion_mejor": {
+            "paso": 30000,
+            "exitos": 7,
+            "choques": 3,
+            "retorno_medio": -10.920952195594207,
+            "retorno_desviacion": 4.02395395735108,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_128/semilla_27/entrenamiento.json",
+          "segundos": 1379.2697804,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 9,
+            "choques": 0,
+            "retorno_medio": -14.688488576413357,
+            "retorno_desviacion": 19.003696175871497,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 6.333333333333333,
+        "choques": 2.6666666666666665,
+        "retorno_medio": -19.93526295569203,
+        "retorno_desviacion": 12.493297987705558,
+        "num_episodios": 10
+      }
+    },
+    {
+      "batch_size": 128,
+      "gamma": 0.97,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/gamma_097_minilote_128/semilla_7/entrenamiento.json",
+          "segundos": 618.0084803000009,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 5,
+            "choques": 3,
+            "retorno_medio": -22.891641372333602,
+            "retorno_desviacion": 27.617894440599724,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/gamma_097_minilote_128/semilla_17/entrenamiento.json",
+          "segundos": 1031.8763496999745,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 7,
+            "choques": 3,
+            "retorno_medio": -8.741605036056688,
+            "retorno_desviacion": 2.765707302228434,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/gamma_097_minilote_128/semilla_27/entrenamiento.json",
+          "segundos": 588.8402068999994,
+          "validacion_mejor": {
+            "paso": 20000,
+            "exitos": 5,
+            "choques": 2,
+            "retorno_medio": -30.959073519629406,
+            "retorno_desviacion": 31.373471479701134,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 5.666666666666667,
+        "choques": 2.6666666666666665,
+        "retorno_medio": -20.86410664267323,
+        "retorno_desviacion": 11.246650579822465,
+        "num_episodios": 10
+      }
+    },
+    {
+      "batch_size": 128,
+      "gamma": 0.98,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/minilote_128/semilla_7/entrenamiento.json",
+          "segundos": 580.9322467000002,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 4,
+            "choques": 6,
+            "retorno_medio": -9.987993936729575,
+            "retorno_desviacion": 3.500269931406123,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/minilote_128/semilla_17/entrenamiento.json",
+          "segundos": 634.4966973999981,
+          "validacion_mejor": {
+            "paso": 30000,
+            "exitos": 6,
+            "choques": 3,
+            "retorno_medio": -17.57489556852469,
+            "retorno_desviacion": 18.96476378494347,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/minilote_128/semilla_27/entrenamiento.json",
+          "segundos": 589.7097118000002,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 7,
+            "choques": 2,
+            "retorno_medio": -24.76897933289406,
+            "retorno_desviacion": 46.05758312647142,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 5.666666666666667,
+        "choques": 3.6666666666666665,
+        "retorno_medio": -17.443956279382775,
+        "retorno_desviacion": 7.3913626039782185,
+        "num_episodios": 10
+      }
+    },
+    {
+      "batch_size": 128,
+      "gamma": 0.99,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/gamma_099_minilote_128/semilla_7/entrenamiento.json",
+          "segundos": 589.5361198999999,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 5,
+            "choques": 5,
+            "retorno_medio": -9.819761982522303,
+            "retorno_desviacion": 3.449132881376145,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/gamma_099_minilote_128/semilla_17/entrenamiento.json",
+          "segundos": 1374.6365957999951,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 6,
+            "choques": 2,
+            "retorno_medio": -22.68479363069897,
+            "retorno_desviacion": 27.767956572307767,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/gamma_099_minilote_128/semilla_27/entrenamiento.json",
+          "segundos": 572.3146004000009,
+          "validacion_mejor": {
+            "paso": 30000,
+            "exitos": 5,
+            "choques": 4,
+            "retorno_medio": -14.652900535936407,
+            "retorno_desviacion": 17.215280414810167,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 5.333333333333333,
+        "choques": 3.6666666666666665,
+        "retorno_medio": -15.719152049719227,
+        "retorno_desviacion": 6.498455896990448,
+        "num_episodios": 10
+      }
+    },
+    {
+      "batch_size": 128,
+      "gamma": 0.995,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/gamma_0995_minilote_128/semilla_7/entrenamiento.json",
+          "segundos": 579.045567000001,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 6,
+            "choques": 4,
+            "retorno_medio": -9.859533246414246,
+            "retorno_desviacion": 3.753691487098331,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/gamma_0995_minilote_128/semilla_17/entrenamiento.json",
+          "segundos": 1391.5333016999648,
+          "validacion_mejor": {
+            "paso": 20000,
+            "exitos": 6,
+            "choques": 3,
+            "retorno_medio": -25.31142093702984,
+            "retorno_desviacion": 28.96156661806514,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/gamma_0995_minilote_128/semilla_27/entrenamiento.json",
+          "segundos": 572.7041707999997,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 7,
+            "choques": 2,
+            "retorno_medio": -15.62096816463001,
+            "retorno_desviacion": 22.637383050282068,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 6.333333333333333,
+        "choques": 3,
+        "retorno_medio": -16.930640782691366,
+        "retorno_desviacion": 7.808754066797353,
+        "num_episodios": 10
+      }
+    },
+    {
+      "batch_size": 64,
+      "gamma": 0.95,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_064/semilla_7/entrenamiento.json",
+          "segundos": 672.9362017000003,
+          "validacion_mejor": {
+            "paso": 30000,
+            "exitos": 5,
+            "choques": 3,
+            "retorno_medio": -26.485312128814485,
+            "retorno_desviacion": 35.28662200768338,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_064/semilla_17/entrenamiento.json",
+          "segundos": 1348.0602321999995,
+          "validacion_mejor": {
+            "paso": 30000,
+            "exitos": 4,
+            "choques": 5,
+            "retorno_medio": -20.915839890435855,
+            "retorno_desviacion": 26.31464238539558,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_064/semilla_27/entrenamiento.json",
+          "segundos": 1467.4218699000012,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 3,
+            "choques": 3,
+            "retorno_medio": -47.14459299174132,
+            "retorno_desviacion": 51.06944652284743,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 4,
+        "choques": 3.6666666666666665,
+        "retorno_medio": -31.51524833699722,
+        "retorno_desviacion": 13.818902489203007,
+        "num_episodios": 10
+      }
+    },
+    {
+      "batch_size": 96,
+      "gamma": 0.95,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_096/semilla_7/entrenamiento.json",
+          "segundos": 1426.3534559000018,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 6,
+            "choques": 3,
+            "retorno_medio": -15.37019219779106,
+            "retorno_desviacion": 18.238521308494605,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_096/semilla_17/entrenamiento.json",
+          "segundos": 1277.8499238000004,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 6,
+            "choques": 2,
+            "retorno_medio": -26.990348208570303,
+            "retorno_desviacion": 34.02254914946625,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_096/semilla_27/entrenamiento.json",
+          "segundos": 829.6975028000015,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 2,
+            "choques": 7,
+            "retorno_medio": -23.041672018987747,
+            "retorno_desviacion": 26.08093021944378,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 4.666666666666667,
+        "choques": 4,
+        "retorno_medio": -21.80073747511637,
+        "retorno_desviacion": 5.908633119033724,
+        "num_episodios": 10
+      }
+    },
+    {
+      "batch_size": 192,
+      "gamma": 0.95,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_192/semilla_7/entrenamiento.json",
+          "segundos": 882.6265813999998,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 4,
+            "choques": 5,
+            "retorno_medio": -15.920890595364181,
+            "retorno_desviacion": 17.402653638966065,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_192/semilla_17/entrenamiento.json",
+          "segundos": 650.567067699998,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 4,
+            "choques": 5,
+            "retorno_medio": -20.03134706686346,
+            "retorno_desviacion": 29.08929736537215,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_192/semilla_27/entrenamiento.json",
+          "segundos": 647.7942227000021,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 4,
+            "choques": 3,
+            "retorno_medio": -47.52878748460667,
+            "retorno_desviacion": 59.36149010023509,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 4,
+        "choques": 4.333333333333333,
+        "retorno_medio": -27.827008382278102,
+        "retorno_desviacion": 17.185576450871103,
+        "num_episodios": 10
+      }
+    },
+    {
+      "batch_size": 256,
+      "gamma": 0.95,
+      "semillas": [
+        {
+          "semilla": 7,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_256/semilla_7/entrenamiento.json",
+          "segundos": 838.912636099998,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 7,
+            "choques": 3,
+            "retorno_medio": -10.652929986128512,
+            "retorno_desviacion": 3.2340464562776856,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 17,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_256/semilla_17/entrenamiento.json",
+          "segundos": 638.2309749000124,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 7,
+            "choques": 3,
+            "retorno_medio": -9.331366858689815,
+            "retorno_desviacion": 3.6705620078331602,
+            "num_episodios": 10
+          }
+        },
+        {
+          "semilla": 27,
+          "historial": "resultados/barrido_40000/gamma_095_minilote_256/semilla_27/entrenamiento.json",
+          "segundos": 1157.5359263000028,
+          "validacion_mejor": {
+            "paso": 40000,
+            "exitos": 3,
+            "choques": 5,
+            "retorno_medio": -28.513563649529186,
+            "retorno_desviacion": 27.88045667349562,
+            "num_episodios": 10
+          }
+        }
+      ],
+      "validacion_mejor": {
+        "exitos": 5.666666666666667,
+        "choques": 3.6666666666666665,
+        "retorno_medio": -16.165953498115837,
+        "retorno_desviacion": 10.713740691906626,
+        "num_episodios": 10
+      }
+    }
+  ],
+  "pendientes": [],
+  "minilote_ganador": 128,
+  "gamma_ganador": 0.95
+}

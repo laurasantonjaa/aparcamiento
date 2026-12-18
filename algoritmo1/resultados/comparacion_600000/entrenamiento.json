@@ -1,0 +1,104 @@
+{
+  "parametros_comunes": {
+    "hidden_layer_sizes": [
+      64,
+      64
+    ],
+    "learning_rate_init": 0.0005,
+    "gamma": 0.99,
+    "epsilon_inicial": 1.0,
+    "epsilon_final": 0.1,
+    "tam_memoria": 6000,
+    "tam_lote": 32,
+    "frecuencia_red_objetivo": 128,
+    "estado_relativo": false,
+    "penalizacion_choque": -10,
+    "pasos": 600000,
+    "validar_cada": 10240
+  },
+  "configuracion": {
+    "entrenamiento": {
+      "salida": "resultados/comparacion_600000",
+      "semillas": [
+        7,
+        17,
+        27
+      ],
+      "pasos": 600000
+    },
+    "dqn": {
+      "hidden_layer_sizes": [
+        64,
+        64
+      ],
+      "learning_rate_init": 0.0005,
+      "gamma": 0.99,
+      "epsilon_inicial": 1.0,
+      "epsilon_final": 0.1,
+      "tam_memoria": 6000,
+      "tam_lote": 32,
+      "frecuencia_red_objetivo": 128,
+      "estado_relativo": false,
+      "penalizacion_choque": -10
+    },
+    "validacion": {
+      "cada_pasos": 10240,
+      "semilla_inicial": 2000,
+      "episodios": 5
+    },
+    "test": {
+      "modelo": null,
+      "semilla_inicial": 1000,
+      "episodios": 20,
+      "penalizacion_choque": -5,
+      "ver_episodios": false
+    }
+  },
+  "entrenamientos": [
+    {
+      "semilla": 7,
+      "modelo": "semilla_7/modelo_mejor.pt",
+      "modelo_final": "semilla_7/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 573440,
+        "retorno_medio": -9.257261607123102,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 1
+      },
+      "actualizaciones": 599969,
+      "segundos": 8668.88960960001,
+      "ultima_perdida": 0.11785008758306503
+    },
+    {
+      "semilla": 17,
+      "modelo": "semilla_17/modelo_mejor.pt",
+      "modelo_final": "semilla_17/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 419840,
+        "retorno_medio": -11.719534801437131,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 2
+      },
+      "actualizaciones": 599969,
+      "segundos": 11398.92584739998,
+      "ultima_perdida": 0.07294979691505432
+    },
+    {
+      "semilla": 27,
+      "modelo": "semilla_27/modelo_mejor.pt",
+      "modelo_final": "semilla_27/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 563200,
+        "retorno_medio": -12.805655277045997,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 1
+      },
+      "actualizaciones": 599969,
+      "segundos": 6242.5820083,
+      "ultima_perdida": 0.0761624127626419
+    }
+  ]
+}

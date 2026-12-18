@@ -1,0 +1,37 @@
+# Rutas relativas a algoritmo3/.
+entrenamiento:
+  salida: resultados/comparacion_600000
+  semillas: [7, 17, 27]
+  pasos: 600000
+  arranque_aleatorio: 500
+
+sac:
+  capas: [128, 128, 128]
+  batch_size: 128
+  tasa: 0.001
+  # 0.98 obtuvo 18/20 frente a 16/20 con 0.99 en la prueba de 40000 pasos, semilla 17.
+  gamma: 0.98
+  tau: 0.01
+  alfa_inicial: 0.01
+
+her:
+  # Con 4, aproximadamente el 80 % del lote usa una meta futura.
+  # Con 0, se usan solo las metas originales.
+  metas_por_original: 4
+
+validacion:
+  cada_pasos: 10240
+  semilla_inicial: 2000
+  episodios: 5
+
+test:
+  # null usa los tres actores guardados en entrenamiento.salida.
+  modelo: null
+  # null guarda evaluacion.json para el grupo o evaluacion_<modelo>.json para un actor.
+  informe: null
+  semilla_inicial: 1000
+  episodios: 20
+  # null siembra por escenario como PPO. Usa 17 para reproducir la secuencia anterior.
+  semilla_aleatorio: null
+  # false, true, en_directo, una semilla de escenario o una lista de semillas.
+  ver_episodios: false

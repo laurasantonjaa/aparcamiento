@@ -1,0 +1,1457 @@
+{
+  "semillas_validacion": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004
+  ],
+  "curvas": {
+    "Semilla 7 \u00b7 red 128\u00d7128 \u00b7 \u03b3 = 0.99": [
+      {
+        "paso": 0,
+        "retorno_medio": -42.09678437953198,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 10240,
+        "retorno_medio": -29.945068035160098,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 20480,
+        "retorno_medio": -125.8820457987991,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 30720,
+        "retorno_medio": -113.61602690655668,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 3,
+        "seleccionado": false
+      },
+      {
+        "paso": 40960,
+        "retorno_medio": -138.4151384722856,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 51200,
+        "retorno_medio": -191.8579151413072,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 61440,
+        "retorno_medio": -202.91200754500176,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 71680,
+        "retorno_medio": -173.46612101569607,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 81920,
+        "retorno_medio": -156.91741102225626,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 92160,
+        "retorno_medio": -122.14772519168079,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 102400,
+        "retorno_medio": -138.66047796553562,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 112640,
+        "retorno_medio": -153.8929800672903,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 122880,
+        "retorno_medio": -178.44101308240664,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 133120,
+        "retorno_medio": -178.3524663854833,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 143360,
+        "retorno_medio": -125.28800755801603,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 153600,
+        "retorno_medio": -156.41195515328727,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 163840,
+        "retorno_medio": -132.7785986247008,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 174080,
+        "retorno_medio": -138.53357830894646,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 184320,
+        "retorno_medio": -126.64652508656518,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 194560,
+        "retorno_medio": -181.2527317977713,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 204800,
+        "retorno_medio": -155.54389450384463,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 215040,
+        "retorno_medio": -175.52831493192764,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 225280,
+        "retorno_medio": -177.1191716811074,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 235520,
+        "retorno_medio": -175.1401203467363,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 245760,
+        "retorno_medio": -127.5029845053848,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 256000,
+        "retorno_medio": -121.21095474375466,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 266240,
+        "retorno_medio": -129.07000521765286,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 276480,
+        "retorno_medio": -103.98021331040134,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 286720,
+        "retorno_medio": -144.6222779828384,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 296960,
+        "retorno_medio": -125.86717108380594,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 307200,
+        "retorno_medio": -153.8257618741323,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 317440,
+        "retorno_medio": -150.25633729275864,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 327680,
+        "retorno_medio": -159.7557195077839,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 337920,
+        "retorno_medio": -152.10512432713296,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 348160,
+        "retorno_medio": -131.14182387111578,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 358400,
+        "retorno_medio": -83.74218420628564,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 368640,
+        "retorno_medio": -52.938558089677954,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 378880,
+        "retorno_medio": -46.67737749305232,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 389120,
+        "retorno_medio": -41.36630988427463,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 399360,
+        "retorno_medio": -28.62809556195061,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 409600,
+        "retorno_medio": -24.821286318592435,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 419840,
+        "retorno_medio": -28.963231102390857,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 430080,
+        "retorno_medio": -28.361204630491592,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 440320,
+        "retorno_medio": -14.601487165457963,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 450560,
+        "retorno_medio": -13.10606058313483,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 460800,
+        "retorno_medio": -12.620035962962799,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 471040,
+        "retorno_medio": -11.745670283114805,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 481280,
+        "retorno_medio": -10.92124144076772,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 491520,
+        "retorno_medio": -10.817796851138102,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 501760,
+        "retorno_medio": -10.151120658206828,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 512000,
+        "retorno_medio": -10.168274162316575,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 522240,
+        "retorno_medio": -10.407662788135099,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 532480,
+        "retorno_medio": -10.491098966007282,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 542720,
+        "retorno_medio": -10.349194954472033,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 552960,
+        "retorno_medio": -10.059014712003284,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 563200,
+        "retorno_medio": -9.486553126837851,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 573440,
+        "retorno_medio": -9.272860569956546,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": true
+      },
+      {
+        "paso": 583680,
+        "retorno_medio": -9.278359084792616,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 593920,
+        "retorno_medio": -9.461224441789673,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 600000,
+        "retorno_medio": -9.949959463199843,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      }
+    ],
+    "Semilla 17 \u00b7 red 128\u00d7128 \u00b7 \u03b3 = 0.99": [
+      {
+        "paso": 0,
+        "retorno_medio": -45.11640468165652,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 10240,
+        "retorno_medio": -50.87340734163242,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 20480,
+        "retorno_medio": -129.4101019760668,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 3,
+        "seleccionado": false
+      },
+      {
+        "paso": 30720,
+        "retorno_medio": -206.083593792518,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 40960,
+        "retorno_medio": -206.3288139692507,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 51200,
+        "retorno_medio": -178.7796381871138,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 61440,
+        "retorno_medio": -172.4535561997207,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 71680,
+        "retorno_medio": -151.20807827251505,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 81920,
+        "retorno_medio": -131.85741308722726,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 92160,
+        "retorno_medio": -133.57975404613677,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 102400,
+        "retorno_medio": -154.55729478333265,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 112640,
+        "retorno_medio": -150.62134022299608,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 122880,
+        "retorno_medio": -153.11498407883715,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 133120,
+        "retorno_medio": -157.72291816709307,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 143360,
+        "retorno_medio": -133.24201973222722,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 153600,
+        "retorno_medio": -138.32381637118286,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 163840,
+        "retorno_medio": -139.09767775293722,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 174080,
+        "retorno_medio": -166.6567419193926,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 184320,
+        "retorno_medio": -165.00327468715196,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 194560,
+        "retorno_medio": -155.70023461809623,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 204800,
+        "retorno_medio": -150.36345905638322,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 215040,
+        "retorno_medio": -149.52342267531787,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 225280,
+        "retorno_medio": -148.74953289711047,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 235520,
+        "retorno_medio": -145.68044797756787,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 245760,
+        "retorno_medio": -138.0200511417655,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 256000,
+        "retorno_medio": -139.57165818875026,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 266240,
+        "retorno_medio": -141.46904562582864,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 276480,
+        "retorno_medio": -129.06672979189847,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 286720,
+        "retorno_medio": -115.89649432518766,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 296960,
+        "retorno_medio": -128.41686404074244,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 307200,
+        "retorno_medio": -126.91560665642461,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 317440,
+        "retorno_medio": -130.1700356054717,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 327680,
+        "retorno_medio": -133.3627262430258,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 337920,
+        "retorno_medio": -136.5328260492649,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 348160,
+        "retorno_medio": -89.43642453070001,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 358400,
+        "retorno_medio": -107.76030145039365,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 368640,
+        "retorno_medio": -90.27606535604336,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 378880,
+        "retorno_medio": -102.713422712853,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 389120,
+        "retorno_medio": -70.21777537249275,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 399360,
+        "retorno_medio": -82.19558591404466,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 409600,
+        "retorno_medio": -117.24286465246792,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 419840,
+        "retorno_medio": -91.25894638095619,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 430080,
+        "retorno_medio": -91.47445492931351,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 440320,
+        "retorno_medio": -93.08730180573839,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 450560,
+        "retorno_medio": -56.437867679847855,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 460800,
+        "retorno_medio": -54.730377238724735,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 471040,
+        "retorno_medio": -45.41678350284571,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 3,
+        "seleccionado": false
+      },
+      {
+        "paso": 481280,
+        "retorno_medio": -37.84990679712163,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 491520,
+        "retorno_medio": -32.025771459463336,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 501760,
+        "retorno_medio": -40.60629854136581,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 512000,
+        "retorno_medio": -39.535614395346656,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 522240,
+        "retorno_medio": -44.02215528616733,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 532480,
+        "retorno_medio": -35.0359141818516,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 542720,
+        "retorno_medio": -43.12924504888423,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 552960,
+        "retorno_medio": -53.36638269562708,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 563200,
+        "retorno_medio": -66.20482395413757,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 573440,
+        "retorno_medio": -58.251428698709255,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 583680,
+        "retorno_medio": -64.45409631217765,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 593920,
+        "retorno_medio": -17.042405755856283,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": true
+      },
+      {
+        "paso": 600000,
+        "retorno_medio": -18.542858318175114,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      }
+    ],
+    "Semilla 27 \u00b7 red 128\u00d7128 \u00b7 \u03b3 = 0.99": [
+      {
+        "paso": 0,
+        "retorno_medio": -36.91030519539936,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 5,
+        "seleccionado": false
+      },
+      {
+        "paso": 10240,
+        "retorno_medio": -80.7803096971225,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 4,
+        "seleccionado": false
+      },
+      {
+        "paso": 20480,
+        "retorno_medio": -116.36616481316807,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 3,
+        "seleccionado": false
+      },
+      {
+        "paso": 30720,
+        "retorno_medio": -105.29279450995057,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 3,
+        "seleccionado": false
+      },
+      {
+        "paso": 40960,
+        "retorno_medio": -130.42978245772898,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 51200,
+        "retorno_medio": -161.40041114071045,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 61440,
+        "retorno_medio": -165.23476402938624,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 71680,
+        "retorno_medio": -117.95849044632173,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 81920,
+        "retorno_medio": -114.14636319521654,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 3,
+        "seleccionado": false
+      },
+      {
+        "paso": 92160,
+        "retorno_medio": -104.46831639919765,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 3,
+        "seleccionado": false
+      },
+      {
+        "paso": 102400,
+        "retorno_medio": -148.65772369115112,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 112640,
+        "retorno_medio": -140.11767462120778,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 3,
+        "seleccionado": false
+      },
+      {
+        "paso": 122880,
+        "retorno_medio": -156.5362231729292,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 133120,
+        "retorno_medio": -150.71050756273513,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 143360,
+        "retorno_medio": -145.82191592762237,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 153600,
+        "retorno_medio": -168.1033737211587,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 163840,
+        "retorno_medio": -127.35032900678706,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 174080,
+        "retorno_medio": -130.36317721509948,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 2,
+        "seleccionado": false
+      },
+      {
+        "paso": 184320,
+        "retorno_medio": -156.11532962455135,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 194560,
+        "retorno_medio": -146.31909786952164,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 204800,
+        "retorno_medio": -139.30163689365617,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 215040,
+        "retorno_medio": -129.54748100614873,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 225280,
+        "retorno_medio": -154.59985307869073,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 235520,
+        "retorno_medio": -130.84104840385245,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 245760,
+        "retorno_medio": -132.86781957807796,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 256000,
+        "retorno_medio": -164.69837541441402,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 266240,
+        "retorno_medio": -171.23020910821987,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 276480,
+        "retorno_medio": -165.9728842202903,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 286720,
+        "retorno_medio": -162.96121022507515,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 296960,
+        "retorno_medio": -159.9213603108169,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 307200,
+        "retorno_medio": -154.55180804718734,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 317440,
+        "retorno_medio": -150.61083700970119,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 327680,
+        "retorno_medio": -158.32794142575557,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 337920,
+        "retorno_medio": -160.93540256743591,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 348160,
+        "retorno_medio": -147.5010929051895,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 358400,
+        "retorno_medio": -124.79883049897917,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 368640,
+        "retorno_medio": -118.01110666236896,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 378880,
+        "retorno_medio": -139.63416535247597,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 389120,
+        "retorno_medio": -127.50215289827035,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 399360,
+        "retorno_medio": -106.7950772873121,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 409600,
+        "retorno_medio": -121.01337245058858,
+        "exitos": 0,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 419840,
+        "retorno_medio": -98.54927162914029,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 430080,
+        "retorno_medio": -120.42364120343564,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 440320,
+        "retorno_medio": -128.06289636833353,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 450560,
+        "retorno_medio": -108.00121323854987,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 460800,
+        "retorno_medio": -100.74349098649914,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 471040,
+        "retorno_medio": -98.00339557988158,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 481280,
+        "retorno_medio": -107.96794631723678,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 491520,
+        "retorno_medio": -45.211268643909236,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 501760,
+        "retorno_medio": -43.810966554017924,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 512000,
+        "retorno_medio": -42.66897291682521,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": false
+      },
+      {
+        "paso": 522240,
+        "retorno_medio": -110.19169066581944,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 532480,
+        "retorno_medio": -91.44314644176549,
+        "exitos": 2,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 542720,
+        "retorno_medio": -77.88617251076465,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 552960,
+        "retorno_medio": -99.76708846392962,
+        "exitos": 1,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 563200,
+        "retorno_medio": -75.0765826646854,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 573440,
+        "retorno_medio": -75.92834986021998,
+        "exitos": 3,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 583680,
+        "retorno_medio": -63.838220943504965,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      },
+      {
+        "paso": 593920,
+        "retorno_medio": -61.162960514477746,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": true
+      },
+      {
+        "paso": 600000,
+        "retorno_medio": -62.168557794161686,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,4559 @@
+{
+  "algoritmo": "SAC propio + HER",
+  "semilla": 17,
+  "pasos": 40000,
+  "dispositivo": "cpu",
+  "capas": [
+    128,
+    128,
+    128
+  ],
+  "batch_size": 128,
+  "tasa": 0.001,
+  "gamma": 0.97,
+  "tau": 0.01,
+  "alfa_inicial": 0.01,
+  "arranque_aleatorio": 500,
+  "validar_cada": 10000,
+  "configuracion": {
+    "entrenamiento": {
+      "semillas": [
+        17
+      ],
+      "pasos": 40000,
+      "arranque_aleatorio": 500
+    },
+    "sac": {
+      "capas": [
+        128,
+        128,
+        128
+      ],
+      "batch_size": 128,
+      "tasa": 0.001,
+      "gamma": 0.97,
+      "tau": 0.01,
+      "alfa_inicial": 0.01
+    },
+    "her": {
+      "metas_por_original": 4
+    },
+    "validacion": {
+      "cada_pasos": 10000,
+      "semilla_inicial": 3000,
+      "episodios": 10
+    }
+  },
+  "validaciones": [
+    {
+      "paso": 0,
+      "exitos": 0,
+      "choques": 10,
+      "agotados": 0,
+      "retorno_medio": -36.31861305879114,
+      "retorno_desviacion": 6.589951716042069,
+      "episodios": [
+        {
+          "semilla": 3000,
+          "pasos": 66,
+          "retorno": -31.53225933335319,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3001,
+          "pasos": 70,
+          "retorno": -44.295224306281135,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3002,
+          "pasos": 55,
+          "retorno": -32.53472256682195,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3003,
+          "pasos": 71,
+          "retorno": -35.88008605359975,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3004,
+          "pasos": 56,
+          "retorno": -25.939866364049948,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3005,
+          "pasos": 77,
+          "retorno": -49.35779726100115,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3006,
+          "pasos": 68,
+          "retorno": -32.39929370833486,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3007,
+          "pasos": 66,
+          "retorno": -40.32329799406243,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3008,
+          "pasos": 54,
+          "retorno": -32.098501856965186,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3009,
+          "pasos": 62,
+          "retorno": -38.82508114344181,
+          "exito": false,
+          "choque": true
+        }
+      ]
+    },
+    {
+      "paso": 10000,
+      "exitos": 0,
+      "choques": 7,
+      "agotados": 3,
+      "retorno_medio": -51.14212136502889,
+      "retorno_desviacion": 55.699433231116316,
+      "episodios": [
+        {
+          "semilla": 3000,
+          "pasos": 35,
+          "retorno": -14.361838157279795,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3001,
+          "pasos": 31,
+          "retorno": -14.848945012504238,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3002,
+          "pasos": 19,
+          "retorno": -13.49103268622625,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3003,
+          "pasos": 500,
+          "retorno": -109.5661610173808,
+          "exito": false,
+          "choque": false
+        },
+        {
+          "semilla": 3004,
+          "pasos": 500,
+          "retorno": -167.75110695358632,
+          "exito": false,
+          "choque": false
+        },
+        {
+          "semilla": 3005,
+          "pasos": 33,
+          "retorno": -16.43039371211009,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3006,
+          "pasos": 500,
+          "retorno": -122.82550170388492,
+          "exito": false,
+          "choque": false
+        },
+        {
+          "semilla": 3007,
+          "pasos": 19,
+          "retorno": -10.173982389702253,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3008,
+          "pasos": 54,
+          "retorno": -27.508731150965236,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3009,
+          "pasos": 19,
+          "retorno": -14.463520866649112,
+          "exito": false,
+          "choque": true
+        }
+      ]
+    },
+    {
+      "paso": 20000,
+      "exitos": 2,
+      "choques": 7,
+      "agotados": 1,
+      "retorno_medio": -18.268930366512784,
+      "retorno_desviacion": 19.080325417643735,
+      "episodios": [
+        {
+          "semilla": 3000,
+          "pasos": 500,
+          "retorno": -74.91024739972043,
+          "exito": false,
+          "choque": false
+        },
+        {
+          "semilla": 3001,
+          "pasos": 23,
+          "retorno": -12.322057278692988,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3002,
+          "pasos": 17,
+          "retorno": -12.62344057693787,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3003,
+          "pasos": 17,
+          "retorno": -12.449029823104878,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3004,
+          "pasos": 22,
+          "retorno": -10.970264016054323,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3005,
+          "pasos": 27,
+          "retorno": -13.70193863162153,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3006,
+          "pasos": 18,
+          "retorno": -10.275583024979152,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3007,
+          "pasos": 18,
+          "retorno": -5.081260090622095,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3008,
+          "pasos": 38,
+          "retorno": -14.86613507764107,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3009,
+          "pasos": 27,
+          "retorno": -15.489347745753513,
+          "exito": false,
+          "choque": true
+        }
+      ]
+    },
+    {
+      "paso": 30000,
+      "exitos": 6,
+      "choques": 1,
+      "agotados": 3,
+      "retorno_medio": -30.58908417695655,
+      "retorno_desviacion": 35.423966846018985,
+      "episodios": [
+        {
+          "semilla": 3000,
+          "pasos": 22,
+          "retorno": -6.136020934125154,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3001,
+          "pasos": 16,
+          "retorno": -5.451948056166226,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3002,
+          "pasos": 24,
+          "retorno": -13.675971230770067,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3003,
+          "pasos": 28,
+          "retorno": -10.486411414965561,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3004,
+          "pasos": 500,
+          "retorno": -64.43993712934159,
+          "exito": false,
+          "choque": false
+        },
+        {
+          "semilla": 3005,
+          "pasos": 35,
+          "retorno": -9.149808282524562,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3006,
+          "pasos": 500,
+          "retorno": -64.83216601848117,
+          "exito": false,
+          "choque": false
+        },
+        {
+          "semilla": 3007,
+          "pasos": 18,
+          "retorno": -4.956295788207972,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3008,
+          "pasos": 34,
+          "retorno": -13.167666261035391,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3009,
+          "pasos": 500,
+          "retorno": -113.59461665394781,
+          "exito": false,
+          "choque": false
+        }
+      ]
+    },
+    {
+      "paso": 40000,
+      "exitos": 7,
+      "choques": 3,
+      "agotados": 0,
+      "retorno_medio": -8.741605036056688,
+      "retorno_desviacion": 2.765707302228434,
+      "episodios": [
+        {
+          "semilla": 3000,
+          "pasos": 20,
+          "retorno": -5.497224637850985,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3001,
+          "pasos": 17,
+          "retorno": -5.653911307702918,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3002,
+          "pasos": 23,
+          "retorno": -13.562598284511033,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3003,
+          "pasos": 26,
+          "retorno": -10.22544582073377,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3004,
+          "pasos": 24,
+          "retorno": -11.155296632464967,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3005,
+          "pasos": 21,
+          "retorno": -7.228236344815802,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3006,
+          "pasos": 21,
+          "retorno": -10.664616427932579,
+          "exito": false,
+          "choque": true
+        },
+        {
+          "semilla": 3007,
+          "pasos": 15,
+          "retorno": -4.486381367904569,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3008,
+          "pasos": 24,
+          "retorno": -9.438534533682352,
+          "exito": true,
+          "choque": false
+        },
+        {
+          "semilla": 3009,
+          "pasos": 23,
+          "retorno": -9.503805002967914,
+          "exito": true,
+          "choque": false
+        }
+      ]
+    }
+  ],
+  "entrenamiento": [
+    {
+      "paso": 52,
+      "duracion": 52,
+      "retorno": -28.761599352525796,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 196,
+      "duracion": 144,
+      "retorno": -72.39513695390467,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 291,
+      "duracion": 95,
+      "retorno": -61.63795047901377,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 389,
+      "duracion": 98,
+      "retorno": -42.45380971905236,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 553,
+      "duracion": 164,
+      "retorno": -87.16851125798924,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 571,
+      "duracion": 18,
+      "retorno": -14.352211883074746,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 595,
+      "duracion": 24,
+      "retorno": -14.953867853945862,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 618,
+      "duracion": 23,
+      "retorno": -14.927998279494368,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 659,
+      "duracion": 41,
+      "retorno": -20.67925018106456,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 678,
+      "duracion": 19,
+      "retorno": -16.39357001123506,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 722,
+      "duracion": 44,
+      "retorno": -22.310531420551875,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 744,
+      "duracion": 22,
+      "retorno": -19.133896567899736,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 873,
+      "duracion": 129,
+      "retorno": -50.6629435782025,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 958,
+      "duracion": 85,
+      "retorno": -38.65303556294382,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 980,
+      "duracion": 22,
+      "retorno": -19.258565454941763,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 1002,
+      "duracion": 22,
+      "retorno": -18.395097068231237,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 1186,
+      "duracion": 184,
+      "retorno": -74.64490452686056,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 1686,
+      "duracion": 500,
+      "retorno": -178.69361354977286,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 2186,
+      "duracion": 500,
+      "retorno": -142.4309985228408,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 2466,
+      "duracion": 280,
+      "retorno": -152.20396801109672,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 2540,
+      "duracion": 74,
+      "retorno": -40.122077807723535,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 2561,
+      "duracion": 21,
+      "retorno": -16.471582949475703,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 2664,
+      "duracion": 103,
+      "retorno": -38.64348996519945,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 2740,
+      "duracion": 76,
+      "retorno": -41.14593483586916,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 2788,
+      "duracion": 48,
+      "retorno": -22.408411524628896,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 3115,
+      "duracion": 327,
+      "retorno": -83.3803173762669,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 3615,
+      "duracion": 500,
+      "retorno": -187.47264880866817,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 3754,
+      "duracion": 139,
+      "retorno": -61.44186176764704,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 4254,
+      "duracion": 500,
+      "retorno": -172.97329880982187,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 4754,
+      "duracion": 500,
+      "retorno": -184.65908741084672,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 4777,
+      "duracion": 23,
+      "retorno": -15.43287660448188,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 4807,
+      "duracion": 30,
+      "retorno": -14.460883118859531,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 4833,
+      "duracion": 26,
+      "retorno": -14.84869185548484,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 4932,
+      "duracion": 99,
+      "retorno": -71.31363001636923,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 4973,
+      "duracion": 41,
+      "retorno": -33.07515768749396,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 5188,
+      "duracion": 215,
+      "retorno": -42.89234082255334,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 5218,
+      "duracion": 30,
+      "retorno": -14.75471816252842,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 5555,
+      "duracion": 337,
+      "retorno": -231.98823343364828,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 5616,
+      "duracion": 61,
+      "retorno": -23.903924751979204,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 5635,
+      "duracion": 19,
+      "retorno": -12.649280954505269,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 5738,
+      "duracion": 103,
+      "retorno": -49.71574443340467,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 5799,
+      "duracion": 61,
+      "retorno": -20.10143999363762,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 5831,
+      "duracion": 32,
+      "retorno": -12.892577884986716,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6102,
+      "duracion": 271,
+      "retorno": -54.20270598377231,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6144,
+      "duracion": 42,
+      "retorno": -16.86922735928927,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6239,
+      "duracion": 95,
+      "retorno": -28.90431021007192,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6657,
+      "duracion": 418,
+      "retorno": -92.34761306836097,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6685,
+      "duracion": 28,
+      "retorno": -21.63373956892216,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6759,
+      "duracion": 74,
+      "retorno": -48.30955798254486,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6778,
+      "duracion": 19,
+      "retorno": -10.726687656184065,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6824,
+      "duracion": 46,
+      "retorno": -18.301677174899275,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6872,
+      "duracion": 48,
+      "retorno": -15.863361124945175,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6905,
+      "duracion": 33,
+      "retorno": -12.065568938353945,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6923,
+      "duracion": 18,
+      "retorno": -13.973670758311478,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6968,
+      "duracion": 45,
+      "retorno": -16.713903435646962,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 6993,
+      "duracion": 25,
+      "retorno": -16.63699013978573,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7025,
+      "duracion": 32,
+      "retorno": -14.5090152705183,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7050,
+      "duracion": 25,
+      "retorno": -14.655727919149292,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7073,
+      "duracion": 23,
+      "retorno": -16.808736372041455,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7102,
+      "duracion": 29,
+      "retorno": -18.626323457263425,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7173,
+      "duracion": 71,
+      "retorno": -29.44140399448457,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7201,
+      "duracion": 28,
+      "retorno": -20.931930429697115,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7223,
+      "duracion": 22,
+      "retorno": -16.301375381539774,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7265,
+      "duracion": 42,
+      "retorno": -19.061168589229553,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7294,
+      "duracion": 29,
+      "retorno": -16.86751904295131,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7382,
+      "duracion": 88,
+      "retorno": -37.024880117839075,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7414,
+      "duracion": 32,
+      "retorno": -26.69251581148717,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7605,
+      "duracion": 191,
+      "retorno": -46.597507554250654,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7663,
+      "duracion": 58,
+      "retorno": -22.559967787107976,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7691,
+      "duracion": 28,
+      "retorno": -21.23200561333296,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 7746,
+      "duracion": 55,
+      "retorno": -28.918750715855452,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 8246,
+      "duracion": 500,
+      "retorno": -136.22081977326886,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 8280,
+      "duracion": 34,
+      "retorno": -19.87118718155019,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 8583,
+      "duracion": 303,
+      "retorno": -72.94153721532157,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 8734,
+      "duracion": 151,
+      "retorno": -42.49577671757014,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9234,
+      "duracion": 500,
+      "retorno": -104.54704047812565,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 9254,
+      "duracion": 20,
+      "retorno": -13.361567706929026,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9277,
+      "duracion": 23,
+      "retorno": -14.533852478408376,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9314,
+      "duracion": 37,
+      "retorno": -21.48087709902932,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9337,
+      "duracion": 23,
+      "retorno": -11.133847158218071,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9371,
+      "duracion": 34,
+      "retorno": -16.135418859575424,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9413,
+      "duracion": 42,
+      "retorno": -16.011826351951427,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9449,
+      "duracion": 36,
+      "retorno": -19.140194706426787,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9515,
+      "duracion": 66,
+      "retorno": -22.802144371007294,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9639,
+      "duracion": 124,
+      "retorno": -38.63523210585538,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9662,
+      "duracion": 23,
+      "retorno": -14.988880983992068,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9706,
+      "duracion": 44,
+      "retorno": -20.893938509242613,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9725,
+      "duracion": 19,
+      "retorno": -12.692923389975295,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9744,
+      "duracion": 19,
+      "retorno": -12.601953869482514,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9799,
+      "duracion": 55,
+      "retorno": -19.16153789991018,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9830,
+      "duracion": 31,
+      "retorno": -16.49529627462097,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 9993,
+      "duracion": 163,
+      "retorno": -25.37857313306976,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 10057,
+      "duracion": 64,
+      "retorno": -26.984758189016198,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 10557,
+      "duracion": 500,
+      "retorno": -122.17283107223001,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 11057,
+      "duracion": 500,
+      "retorno": -96.86711582080159,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 11086,
+      "duracion": 29,
+      "retorno": -12.630694031495207,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 11105,
+      "duracion": 19,
+      "retorno": -12.223199081891085,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 11197,
+      "duracion": 92,
+      "retorno": -18.093114250258754,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 11524,
+      "duracion": 327,
+      "retorno": -55.83780150133361,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 11552,
+      "duracion": 28,
+      "retorno": -14.095170638831414,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 11572,
+      "duracion": 20,
+      "retorno": -5.891504449248651,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 11608,
+      "duracion": 36,
+      "retorno": -14.826547531986895,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 11692,
+      "duracion": 84,
+      "retorno": -25.332558004333237,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 11744,
+      "duracion": 52,
+      "retorno": -23.85109140101447,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 11762,
+      "duracion": 18,
+      "retorno": -13.783644232069584,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 11942,
+      "duracion": 180,
+      "retorno": -42.82205962852271,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 12135,
+      "duracion": 193,
+      "retorno": -33.54225282920785,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 12185,
+      "duracion": 50,
+      "retorno": -19.078866333631723,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 12210,
+      "duracion": 25,
+      "retorno": -13.399127163735916,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 12415,
+      "duracion": 205,
+      "retorno": -42.365025556006415,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 12437,
+      "duracion": 22,
+      "retorno": -13.856621761277053,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 12468,
+      "duracion": 31,
+      "retorno": -15.953536453597088,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 12488,
+      "duracion": 20,
+      "retorno": -11.270934393680957,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 12509,
+      "duracion": 21,
+      "retorno": -12.84237136609543,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 12528,
+      "duracion": 19,
+      "retorno": -10.977191853647437,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 13028,
+      "duracion": 500,
+      "retorno": -82.9365668020668,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 13059,
+      "duracion": 31,
+      "retorno": -14.38355861295126,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 13090,
+      "duracion": 31,
+      "retorno": -17.20757099743378,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 13117,
+      "duracion": 27,
+      "retorno": -13.721396663970122,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 13157,
+      "duracion": 40,
+      "retorno": -15.994959172424956,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 13176,
+      "duracion": 19,
+      "retorno": -6.050700546624289,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 13676,
+      "duracion": 500,
+      "retorno": -123.75701151285385,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 13691,
+      "duracion": 15,
+      "retorno": -12.751016936463497,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 13709,
+      "duracion": 18,
+      "retorno": -12.30389947868227,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 13777,
+      "duracion": 68,
+      "retorno": -20.87817120643305,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 13851,
+      "duracion": 74,
+      "retorno": -20.159809458681053,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 13868,
+      "duracion": 17,
+      "retorno": -13.235232809638102,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 13958,
+      "duracion": 90,
+      "retorno": -15.391174606226926,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 13978,
+      "duracion": 20,
+      "retorno": -11.93380519391605,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14023,
+      "duracion": 45,
+      "retorno": -22.648433663428804,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14343,
+      "duracion": 320,
+      "retorno": -55.78048686986118,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14440,
+      "duracion": 97,
+      "retorno": -33.77019773114225,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14465,
+      "duracion": 25,
+      "retorno": -13.495873831082235,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14489,
+      "duracion": 24,
+      "retorno": -12.725031206436068,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14510,
+      "duracion": 21,
+      "retorno": -11.447904466704827,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14528,
+      "duracion": 18,
+      "retorno": -12.048760299860515,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14553,
+      "duracion": 25,
+      "retorno": -18.780559653408428,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14599,
+      "duracion": 46,
+      "retorno": -22.310301246388086,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14628,
+      "duracion": 29,
+      "retorno": -12.669131312329661,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 14654,
+      "duracion": 26,
+      "retorno": -13.665197932682423,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15009,
+      "duracion": 355,
+      "retorno": -73.47833464605269,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15031,
+      "duracion": 22,
+      "retorno": -14.782275611271617,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15051,
+      "duracion": 20,
+      "retorno": -13.837060307657989,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15083,
+      "duracion": 32,
+      "retorno": -13.444822666296172,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15105,
+      "duracion": 22,
+      "retorno": -13.772383880635097,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15138,
+      "duracion": 33,
+      "retorno": -17.985049846289503,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15195,
+      "duracion": 57,
+      "retorno": -16.08507212769639,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15234,
+      "duracion": 39,
+      "retorno": -18.318389018097985,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15734,
+      "duracion": 500,
+      "retorno": -80.19629330222523,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 15796,
+      "duracion": 62,
+      "retorno": -19.33417748241331,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15827,
+      "duracion": 31,
+      "retorno": -11.09839037570419,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 15847,
+      "duracion": 20,
+      "retorno": -12.10855995104274,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15868,
+      "duracion": 21,
+      "retorno": -12.342932385138154,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 15928,
+      "duracion": 60,
+      "retorno": -13.83737510672539,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 15950,
+      "duracion": 22,
+      "retorno": -6.501056002667233,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 15977,
+      "duracion": 27,
+      "retorno": -14.161226218210354,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16025,
+      "duracion": 48,
+      "retorno": -16.798400842421383,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16053,
+      "duracion": 28,
+      "retorno": -10.42153559075771,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 16073,
+      "duracion": 20,
+      "retorno": -14.790506819801676,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16141,
+      "duracion": 68,
+      "retorno": -12.891743414887031,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 16162,
+      "duracion": 21,
+      "retorno": -11.415608917939384,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16185,
+      "duracion": 23,
+      "retorno": -12.33588371562993,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16202,
+      "duracion": 17,
+      "retorno": -3.2134916499629744,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 16222,
+      "duracion": 20,
+      "retorno": -7.124387503875591,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 16244,
+      "duracion": 22,
+      "retorno": -7.5144231926060465,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 16310,
+      "duracion": 66,
+      "retorno": -31.18273887865502,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16333,
+      "duracion": 23,
+      "retorno": -14.858717728412685,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16361,
+      "duracion": 28,
+      "retorno": -14.156112763505423,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16381,
+      "duracion": 20,
+      "retorno": -14.43135143009247,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16411,
+      "duracion": 30,
+      "retorno": -13.913684356346835,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16885,
+      "duracion": 474,
+      "retorno": -92.37407551789669,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 16990,
+      "duracion": 105,
+      "retorno": -18.226508281390664,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 17022,
+      "duracion": 32,
+      "retorno": -16.712547322888696,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 17522,
+      "duracion": 500,
+      "retorno": -85.6474007385465,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 17583,
+      "duracion": 61,
+      "retorno": -20.52177388552952,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 17647,
+      "duracion": 64,
+      "retorno": -21.255135828340418,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 17665,
+      "duracion": 18,
+      "retorno": -5.286034349581707,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 17682,
+      "duracion": 17,
+      "retorno": -13.174599587860254,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 17701,
+      "duracion": 19,
+      "retorno": -14.554594970026493,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 17727,
+      "duracion": 26,
+      "retorno": -7.945532751346398,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 17756,
+      "duracion": 29,
+      "retorno": -15.950066801910852,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 17794,
+      "duracion": 38,
+      "retorno": -9.960592793448841,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 17828,
+      "duracion": 34,
+      "retorno": -20.211888437287943,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 17849,
+      "duracion": 21,
+      "retorno": -10.33324276083319,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 17885,
+      "duracion": 36,
+      "retorno": -15.542115077396378,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 18102,
+      "duracion": 217,
+      "retorno": -39.954499085434605,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18119,
+      "duracion": 17,
+      "retorno": -3.951369768499905,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18357,
+      "duracion": 238,
+      "retorno": -41.66272090264833,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18372,
+      "duracion": 15,
+      "retorno": -3.760485990729913,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18422,
+      "duracion": 50,
+      "retorno": -17.862731371410835,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18453,
+      "duracion": 31,
+      "retorno": -8.622722560560454,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18471,
+      "duracion": 18,
+      "retorno": -5.281094793123186,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18485,
+      "duracion": 14,
+      "retorno": -2.8089123719840168,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18570,
+      "duracion": 85,
+      "retorno": -23.45330140469973,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 18593,
+      "duracion": 23,
+      "retorno": -9.382960503690766,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18619,
+      "duracion": 26,
+      "retorno": -15.281005241544507,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 18659,
+      "duracion": 40,
+      "retorno": -10.565446162662417,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18674,
+      "duracion": 15,
+      "retorno": -3.8580864269447583,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18701,
+      "duracion": 27,
+      "retorno": -11.626193340541684,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18812,
+      "duracion": 111,
+      "retorno": -33.2002745646608,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 18841,
+      "duracion": 29,
+      "retorno": -17.16690010640168,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 18925,
+      "duracion": 84,
+      "retorno": -24.064343990338145,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 18951,
+      "duracion": 26,
+      "retorno": -5.901692777555002,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 18974,
+      "duracion": 23,
+      "retorno": -11.90665647780358,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 18991,
+      "duracion": 17,
+      "retorno": -4.964780679755836,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19091,
+      "duracion": 100,
+      "retorno": -25.87932807819281,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19129,
+      "duracion": 38,
+      "retorno": -19.396151793386487,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19154,
+      "duracion": 25,
+      "retorno": -11.515314996521518,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19176,
+      "duracion": 22,
+      "retorno": -13.769022370078511,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19195,
+      "duracion": 19,
+      "retorno": -11.227313980475024,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19244,
+      "duracion": 49,
+      "retorno": -20.242283658800254,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19262,
+      "duracion": 18,
+      "retorno": -6.572119660983339,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19339,
+      "duracion": 77,
+      "retorno": -23.43003052602993,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19358,
+      "duracion": 19,
+      "retorno": -10.35209971725155,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19375,
+      "duracion": 17,
+      "retorno": -11.358532560544141,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19394,
+      "duracion": 19,
+      "retorno": -13.217619344190437,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19414,
+      "duracion": 20,
+      "retorno": -12.875710701998546,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19432,
+      "duracion": 18,
+      "retorno": -5.069288837786376,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19454,
+      "duracion": 22,
+      "retorno": -12.306817044665058,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19490,
+      "duracion": 36,
+      "retorno": -9.262735664880747,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19564,
+      "duracion": 74,
+      "retorno": -19.491152746017598,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19583,
+      "duracion": 19,
+      "retorno": -13.140488985120454,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19612,
+      "duracion": 29,
+      "retorno": -7.51981845668978,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19644,
+      "duracion": 32,
+      "retorno": -16.85622161618314,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19684,
+      "duracion": 40,
+      "retorno": -11.623185765244292,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19704,
+      "duracion": 20,
+      "retorno": -11.275007373882922,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 19734,
+      "duracion": 30,
+      "retorno": -8.943531784556109,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19770,
+      "duracion": 36,
+      "retorno": -8.350455615888064,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 19791,
+      "duracion": 21,
+      "retorno": -6.1386608603825445,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 20111,
+      "duracion": 320,
+      "retorno": -64.4239673611838,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 20136,
+      "duracion": 25,
+      "retorno": -7.47937040161091,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 20165,
+      "duracion": 29,
+      "retorno": -14.279055717887033,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 20186,
+      "duracion": 21,
+      "retorno": -14.567318825571384,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 20205,
+      "duracion": 19,
+      "retorno": -6.423668205063063,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 20222,
+      "duracion": 17,
+      "retorno": -5.917321404313148,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 20243,
+      "duracion": 21,
+      "retorno": -6.3546684584233875,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 20266,
+      "duracion": 23,
+      "retorno": -8.117896399950594,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 20290,
+      "duracion": 24,
+      "retorno": -8.99932006909818,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 20314,
+      "duracion": 24,
+      "retorno": -15.523890830394837,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 20351,
+      "duracion": 37,
+      "retorno": -17.03763224194175,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 20407,
+      "duracion": 56,
+      "retorno": -16.480163756480113,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 20424,
+      "duracion": 17,
+      "retorno": -3.264626300058899,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 20924,
+      "duracion": 500,
+      "retorno": -69.21515847960434,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 20952,
+      "duracion": 28,
+      "retorno": -13.938207396739475,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 20972,
+      "duracion": 20,
+      "retorno": -13.080655965629512,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21002,
+      "duracion": 30,
+      "retorno": -18.000087935131525,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21024,
+      "duracion": 22,
+      "retorno": -12.776015451970629,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21044,
+      "duracion": 20,
+      "retorno": -11.59313202048568,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21099,
+      "duracion": 55,
+      "retorno": -12.026821880841036,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 21124,
+      "duracion": 25,
+      "retorno": -11.256636380737927,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21145,
+      "duracion": 21,
+      "retorno": -14.11335916552801,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21181,
+      "duracion": 36,
+      "retorno": -17.71105882889255,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21219,
+      "duracion": 38,
+      "retorno": -13.301136065366066,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21250,
+      "duracion": 31,
+      "retorno": -15.724991902213583,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21280,
+      "duracion": 30,
+      "retorno": -9.148911222569213,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 21296,
+      "duracion": 16,
+      "retorno": -4.8478121906029426,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 21318,
+      "duracion": 22,
+      "retorno": -14.06525915812768,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21556,
+      "duracion": 238,
+      "retorno": -43.220503308176056,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 21576,
+      "duracion": 20,
+      "retorno": -10.712993838115882,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21596,
+      "duracion": 20,
+      "retorno": -10.961231032563155,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 21632,
+      "duracion": 36,
+      "retorno": -15.079012075141863,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 22024,
+      "duracion": 392,
+      "retorno": -53.92326092168529,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 22045,
+      "duracion": 21,
+      "retorno": -6.597463708436126,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 22067,
+      "duracion": 22,
+      "retorno": -14.043795218814338,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 22107,
+      "duracion": 40,
+      "retorno": -20.932865932829692,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 22140,
+      "duracion": 33,
+      "retorno": -16.742377697288475,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 22178,
+      "duracion": 38,
+      "retorno": -14.275750414875901,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 22199,
+      "duracion": 21,
+      "retorno": -13.290356203699634,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 22222,
+      "duracion": 23,
+      "retorno": -8.812861715305212,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 22438,
+      "duracion": 216,
+      "retorno": -49.0571491603753,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 22458,
+      "duracion": 20,
+      "retorno": -9.818917625266039,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 22499,
+      "duracion": 41,
+      "retorno": -16.38147619946194,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 22999,
+      "duracion": 500,
+      "retorno": -93.56407394281368,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 23022,
+      "duracion": 23,
+      "retorno": -12.322871607455472,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 23038,
+      "duracion": 16,
+      "retorno": -3.979199163766575,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23073,
+      "duracion": 35,
+      "retorno": -9.90880431142097,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23102,
+      "duracion": 29,
+      "retorno": -14.951761369650713,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 23160,
+      "duracion": 58,
+      "retorno": -23.773589105293198,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 23382,
+      "duracion": 222,
+      "retorno": -41.117936999292596,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 23408,
+      "duracion": 26,
+      "retorno": -10.622094110811645,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 23430,
+      "duracion": 22,
+      "retorno": -6.651555432912129,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23519,
+      "duracion": 89,
+      "retorno": -25.208383247798448,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 23538,
+      "duracion": 19,
+      "retorno": -5.456074745448864,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23690,
+      "duracion": 152,
+      "retorno": -35.37355452798193,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 23722,
+      "duracion": 32,
+      "retorno": -11.261653784842064,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23745,
+      "duracion": 23,
+      "retorno": -9.269663607570187,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23782,
+      "duracion": 37,
+      "retorno": -14.400481297663722,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23804,
+      "duracion": 22,
+      "retorno": -8.50283835126349,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23837,
+      "duracion": 33,
+      "retorno": -8.0789191400032,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23861,
+      "duracion": 24,
+      "retorno": -14.277067178373652,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 23876,
+      "duracion": 15,
+      "retorno": -3.8441613267896666,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23909,
+      "duracion": 33,
+      "retorno": -9.621493051656783,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23927,
+      "duracion": 18,
+      "retorno": -5.82716283152908,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 23948,
+      "duracion": 21,
+      "retorno": -12.036290221656152,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 24017,
+      "duracion": 69,
+      "retorno": -14.891478938105319,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24060,
+      "duracion": 43,
+      "retorno": -11.931927728266944,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24237,
+      "duracion": 177,
+      "retorno": -29.719748813456672,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24278,
+      "duracion": 41,
+      "retorno": -13.109080292846789,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24306,
+      "duracion": 28,
+      "retorno": -13.4694864780379,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 24328,
+      "duracion": 22,
+      "retorno": -14.672050076277275,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 24351,
+      "duracion": 23,
+      "retorno": -5.218188590044875,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24378,
+      "duracion": 27,
+      "retorno": -9.642699839446346,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24405,
+      "duracion": 27,
+      "retorno": -7.414373809992547,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24420,
+      "duracion": 15,
+      "retorno": -3.7909470002326158,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24435,
+      "duracion": 15,
+      "retorno": -10.318259682756171,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 24561,
+      "duracion": 126,
+      "retorno": -20.926036730435513,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 24972,
+      "duracion": 411,
+      "retorno": -73.2292721607239,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 24992,
+      "duracion": 20,
+      "retorno": -10.413169758602885,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 25030,
+      "duracion": 38,
+      "retorno": -14.288078721488874,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25051,
+      "duracion": 21,
+      "retorno": -7.0933279553790385,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25086,
+      "duracion": 35,
+      "retorno": -12.688713897661094,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 25107,
+      "duracion": 21,
+      "retorno": -6.626599352210365,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25125,
+      "duracion": 18,
+      "retorno": -5.191277745099126,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25175,
+      "duracion": 50,
+      "retorno": -8.349974107109315,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25229,
+      "duracion": 54,
+      "retorno": -15.922569783745043,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 25261,
+      "duracion": 32,
+      "retorno": -12.706141725899274,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25282,
+      "duracion": 21,
+      "retorno": -6.762734035554173,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25323,
+      "duracion": 41,
+      "retorno": -14.566569542685205,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25359,
+      "duracion": 36,
+      "retorno": -10.214375099263771,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25381,
+      "duracion": 22,
+      "retorno": -12.391052458406005,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 25411,
+      "duracion": 30,
+      "retorno": -10.813834299178335,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25434,
+      "duracion": 23,
+      "retorno": -9.189406452955188,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25567,
+      "duracion": 133,
+      "retorno": -23.078634854832988,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 25598,
+      "duracion": 31,
+      "retorno": -12.153122752308866,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26078,
+      "duracion": 480,
+      "retorno": -88.56104895090385,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 26096,
+      "duracion": 18,
+      "retorno": -10.181334900907434,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 26111,
+      "duracion": 15,
+      "retorno": -3.121911673523449,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26129,
+      "duracion": 18,
+      "retorno": -5.8105945252854685,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26147,
+      "duracion": 18,
+      "retorno": -5.13379826209126,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26164,
+      "duracion": 17,
+      "retorno": -5.79825759887093,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26180,
+      "duracion": 16,
+      "retorno": -4.857849675691698,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26201,
+      "duracion": 21,
+      "retorno": -9.031333952673478,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26223,
+      "duracion": 22,
+      "retorno": -8.636100876446408,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26255,
+      "duracion": 32,
+      "retorno": -12.44010891455088,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26279,
+      "duracion": 24,
+      "retorno": -14.394914816539586,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 26298,
+      "duracion": 19,
+      "retorno": -5.190430278816225,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26319,
+      "duracion": 21,
+      "retorno": -8.1544557431369,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26337,
+      "duracion": 18,
+      "retorno": -4.168525658682243,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26353,
+      "duracion": 16,
+      "retorno": -3.9541289247576574,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26372,
+      "duracion": 19,
+      "retorno": -10.183811762626142,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 26393,
+      "duracion": 21,
+      "retorno": -8.059886097825451,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26408,
+      "duracion": 15,
+      "retorno": -3.7616116735055596,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26430,
+      "duracion": 22,
+      "retorno": -12.4153427292187,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 26446,
+      "duracion": 16,
+      "retorno": -3.016146408682349,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26461,
+      "duracion": 15,
+      "retorno": -3.738592517885998,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26485,
+      "duracion": 24,
+      "retorno": -9.175137569142143,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26509,
+      "duracion": 24,
+      "retorno": -8.85447569038436,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26536,
+      "duracion": 27,
+      "retorno": -7.72214259869746,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26562,
+      "duracion": 26,
+      "retorno": -9.543197073211632,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26592,
+      "duracion": 30,
+      "retorno": -9.358045498515246,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26618,
+      "duracion": 26,
+      "retorno": -9.04969198208153,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26639,
+      "duracion": 21,
+      "retorno": -11.289597888938136,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 26657,
+      "duracion": 18,
+      "retorno": -6.532112493370423,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26677,
+      "duracion": 20,
+      "retorno": -6.404807512170353,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26705,
+      "duracion": 28,
+      "retorno": -10.05368697535443,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26727,
+      "duracion": 22,
+      "retorno": -12.021617685244347,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 26749,
+      "duracion": 22,
+      "retorno": -6.3187860684152755,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 26840,
+      "duracion": 91,
+      "retorno": -24.877002805215515,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 26891,
+      "duracion": 51,
+      "retorno": -17.560485387088,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27034,
+      "duracion": 143,
+      "retorno": -30.473564233832228,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27051,
+      "duracion": 17,
+      "retorno": -8.649337207970376,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27075,
+      "duracion": 24,
+      "retorno": -6.167535808869141,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27107,
+      "duracion": 32,
+      "retorno": -11.353560573230084,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27125,
+      "duracion": 18,
+      "retorno": -5.015318948714311,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27157,
+      "duracion": 32,
+      "retorno": -11.190213945691257,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27277,
+      "duracion": 120,
+      "retorno": -30.09822157722503,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27443,
+      "duracion": 166,
+      "retorno": -36.77094968117123,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27468,
+      "duracion": 25,
+      "retorno": -15.462156068742678,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27484,
+      "duracion": 16,
+      "retorno": -4.572163924356403,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27508,
+      "duracion": 24,
+      "retorno": -9.51450683483984,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27530,
+      "duracion": 22,
+      "retorno": -7.423066463635664,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27554,
+      "duracion": 24,
+      "retorno": -7.447268208170482,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27597,
+      "duracion": 43,
+      "retorno": -8.035806261289787,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27700,
+      "duracion": 103,
+      "retorno": -22.646313465053943,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27721,
+      "duracion": 21,
+      "retorno": -13.460472506407346,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27738,
+      "duracion": 17,
+      "retorno": -5.036390613815254,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27754,
+      "duracion": 16,
+      "retorno": -4.224339329343592,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27774,
+      "duracion": 20,
+      "retorno": -5.4805485241007865,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27802,
+      "duracion": 28,
+      "retorno": -10.650587401903296,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27828,
+      "duracion": 26,
+      "retorno": -9.731729513725972,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27862,
+      "duracion": 34,
+      "retorno": -13.843157728237603,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27884,
+      "duracion": 22,
+      "retorno": -11.713100150719733,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 27911,
+      "duracion": 27,
+      "retorno": -8.973869852681284,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27935,
+      "duracion": 24,
+      "retorno": -9.568520047510146,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27957,
+      "duracion": 22,
+      "retorno": -6.437609078682896,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 27972,
+      "duracion": 15,
+      "retorno": -4.3580239045347495,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28031,
+      "duracion": 59,
+      "retorno": -23.269847435243953,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 28052,
+      "duracion": 21,
+      "retorno": -3.855538917343842,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28094,
+      "duracion": 42,
+      "retorno": -15.427597032633088,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28404,
+      "duracion": 310,
+      "retorno": -53.13426187565556,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 28426,
+      "duracion": 22,
+      "retorno": -11.820698717234464,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 28448,
+      "duracion": 22,
+      "retorno": -13.115305194834981,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 28667,
+      "duracion": 219,
+      "retorno": -41.347700137540556,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 28737,
+      "duracion": 70,
+      "retorno": -19.27660509192705,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 28773,
+      "duracion": 36,
+      "retorno": -12.579981146482382,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28796,
+      "duracion": 23,
+      "retorno": -6.786928594827547,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28819,
+      "duracion": 23,
+      "retorno": -14.277169553295192,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 28835,
+      "duracion": 16,
+      "retorno": -4.2220426664282575,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28857,
+      "duracion": 22,
+      "retorno": -7.457093207812534,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28878,
+      "duracion": 21,
+      "retorno": -10.509416060084195,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 28898,
+      "duracion": 20,
+      "retorno": -7.718855824449634,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28913,
+      "duracion": 15,
+      "retorno": -3.8660912872109146,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28928,
+      "duracion": 15,
+      "retorno": -3.7142160403923192,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28956,
+      "duracion": 28,
+      "retorno": -7.076826520015398,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 28989,
+      "duracion": 33,
+      "retorno": -13.242975744512611,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29025,
+      "duracion": 36,
+      "retorno": -11.628312752341616,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29047,
+      "duracion": 22,
+      "retorno": -11.308712873525796,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 29065,
+      "duracion": 18,
+      "retorno": -4.182153946582745,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29090,
+      "duracion": 25,
+      "retorno": -8.142649097493617,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29115,
+      "duracion": 25,
+      "retorno": -9.916518263160325,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29135,
+      "duracion": 20,
+      "retorno": -7.255747778855536,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29152,
+      "duracion": 17,
+      "retorno": -4.868011087898466,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29652,
+      "duracion": 500,
+      "retorno": -76.49725310005317,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 29676,
+      "duracion": 24,
+      "retorno": -9.659244079189643,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29699,
+      "duracion": 23,
+      "retorno": -12.945275628823948,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 29747,
+      "duracion": 48,
+      "retorno": -15.193322391519406,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29772,
+      "duracion": 25,
+      "retorno": -9.309661665646164,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29800,
+      "duracion": 28,
+      "retorno": -9.23714968640995,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 29824,
+      "duracion": 24,
+      "retorno": -14.636356930088223,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 29851,
+      "duracion": 27,
+      "retorno": -14.845676460781823,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 30293,
+      "duracion": 442,
+      "retorno": -69.09027904330507,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30316,
+      "duracion": 23,
+      "retorno": -9.23688073384619,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30337,
+      "duracion": 21,
+      "retorno": -13.694575182250507,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 30531,
+      "duracion": 194,
+      "retorno": -30.545587629025636,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30547,
+      "duracion": 16,
+      "retorno": -4.57735807072902,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30804,
+      "duracion": 257,
+      "retorno": -38.1858983543073,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30827,
+      "duracion": 23,
+      "retorno": -9.638241678805684,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30847,
+      "duracion": 20,
+      "retorno": -7.679311676092072,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30869,
+      "duracion": 22,
+      "retorno": -6.8944282786174345,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30910,
+      "duracion": 41,
+      "retorno": -16.43358568657378,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30932,
+      "duracion": 22,
+      "retorno": -7.442411865695429,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30965,
+      "duracion": 33,
+      "retorno": -9.79475893194341,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 30980,
+      "duracion": 15,
+      "retorno": -3.719023629145096,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31015,
+      "duracion": 35,
+      "retorno": -9.754884877002414,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31035,
+      "duracion": 20,
+      "retorno": -4.486906798124361,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31051,
+      "duracion": 16,
+      "retorno": -4.653643249951896,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31074,
+      "duracion": 23,
+      "retorno": -14.607141718171484,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31097,
+      "duracion": 23,
+      "retorno": -12.460529715934847,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31112,
+      "duracion": 15,
+      "retorno": -4.545999027542463,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31135,
+      "duracion": 23,
+      "retorno": -5.430036604425333,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31154,
+      "duracion": 19,
+      "retorno": -11.95657968795819,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31179,
+      "duracion": 25,
+      "retorno": -14.027403811816555,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31193,
+      "duracion": 14,
+      "retorno": -3.011055126226623,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31243,
+      "duracion": 50,
+      "retorno": -10.193455152208124,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31743,
+      "duracion": 500,
+      "retorno": -85.31141960920777,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 31758,
+      "duracion": 15,
+      "retorno": -3.6844463970600305,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31778,
+      "duracion": 20,
+      "retorno": -4.831518453815745,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31810,
+      "duracion": 32,
+      "retorno": -14.183274774756153,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31840,
+      "duracion": 30,
+      "retorno": -12.830978045297435,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31865,
+      "duracion": 25,
+      "retorno": -14.809005968405828,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31889,
+      "duracion": 24,
+      "retorno": -13.488789033421828,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31915,
+      "duracion": 26,
+      "retorno": -7.828067295756704,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 31950,
+      "duracion": 35,
+      "retorno": -19.155043028812372,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31974,
+      "duracion": 24,
+      "retorno": -15.218650347267502,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 31997,
+      "duracion": 23,
+      "retorno": -7.606906863168094,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 32497,
+      "duracion": 500,
+      "retorno": -96.13540039148553,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 32521,
+      "duracion": 24,
+      "retorno": -9.182494603303107,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33021,
+      "duracion": 500,
+      "retorno": -78.73393760501635,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 33037,
+      "duracion": 16,
+      "retorno": -3.8431345967621264,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33055,
+      "duracion": 18,
+      "retorno": -4.932454795937636,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33078,
+      "duracion": 23,
+      "retorno": -7.370403698457112,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33097,
+      "duracion": 19,
+      "retorno": -4.39392048535139,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33114,
+      "duracion": 17,
+      "retorno": -4.95593907210942,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33134,
+      "duracion": 20,
+      "retorno": -5.515452759621924,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33156,
+      "duracion": 22,
+      "retorno": -8.925439212796517,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33203,
+      "duracion": 47,
+      "retorno": -15.937157404549392,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33703,
+      "duracion": 500,
+      "retorno": -76.29262508091855,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 33718,
+      "duracion": 15,
+      "retorno": -3.9276315635448373,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33739,
+      "duracion": 21,
+      "retorno": -7.235499570996436,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33762,
+      "duracion": 23,
+      "retorno": -9.758013420674779,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 33783,
+      "duracion": 21,
+      "retorno": -10.96220028771054,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 34084,
+      "duracion": 301,
+      "retorno": -58.53381779092265,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 34105,
+      "duracion": 21,
+      "retorno": -12.11894275212053,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 34132,
+      "duracion": 27,
+      "retorno": -13.143155743518017,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 34163,
+      "duracion": 31,
+      "retorno": -8.662946584892868,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34182,
+      "duracion": 19,
+      "retorno": -5.471984397028872,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34205,
+      "duracion": 23,
+      "retorno": -6.543825215416976,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34705,
+      "duracion": 500,
+      "retorno": -74.02695561111896,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 34722,
+      "duracion": 17,
+      "retorno": -3.3938225853041044,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34745,
+      "duracion": 23,
+      "retorno": -6.5587000031287666,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34765,
+      "duracion": 20,
+      "retorno": -11.270074457152552,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 34789,
+      "duracion": 24,
+      "retorno": -7.9505850812474295,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34803,
+      "duracion": 14,
+      "retorno": -3.5470153248024396,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34830,
+      "duracion": 27,
+      "retorno": -8.328721642202288,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34846,
+      "duracion": 16,
+      "retorno": -3.8689089837882733,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 34869,
+      "duracion": 23,
+      "retorno": -8.544615620680926,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 35369,
+      "duracion": 500,
+      "retorno": -80.0069534788103,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 35407,
+      "duracion": 38,
+      "retorno": -14.973036690151545,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 35432,
+      "duracion": 25,
+      "retorno": -12.631199167471381,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 35472,
+      "duracion": 40,
+      "retorno": -14.341549046296675,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 35613,
+      "duracion": 141,
+      "retorno": -26.68590449909366,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 35637,
+      "duracion": 24,
+      "retorno": -8.274452546519061,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 35661,
+      "duracion": 24,
+      "retorno": -7.215244222234192,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 35681,
+      "duracion": 20,
+      "retorno": -6.270208864859474,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 35957,
+      "duracion": 276,
+      "retorno": -42.03247966654516,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 35973,
+      "duracion": 16,
+      "retorno": -4.636570812657228,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36003,
+      "duracion": 30,
+      "retorno": -6.423925169042408,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36087,
+      "duracion": 84,
+      "retorno": -23.688057859964093,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 36138,
+      "duracion": 51,
+      "retorno": -9.880833591150846,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36155,
+      "duracion": 17,
+      "retorno": -4.7630795069438925,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36211,
+      "duracion": 56,
+      "retorno": -13.484921851438601,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36241,
+      "duracion": 30,
+      "retorno": -10.899996218366871,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36267,
+      "duracion": 26,
+      "retorno": -8.884114508878747,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36287,
+      "duracion": 20,
+      "retorno": -5.471747538313941,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36690,
+      "duracion": 403,
+      "retorno": -58.43005941025233,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36705,
+      "duracion": 15,
+      "retorno": -4.577732514498151,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36720,
+      "duracion": 15,
+      "retorno": -4.383607162715109,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36737,
+      "duracion": 17,
+      "retorno": -4.43603449603847,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36751,
+      "duracion": 14,
+      "retorno": -3.590352825686753,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36767,
+      "duracion": 16,
+      "retorno": -4.635196584910252,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36859,
+      "duracion": 92,
+      "retorno": -16.345904591679414,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36884,
+      "duracion": 25,
+      "retorno": -10.014037004643347,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36906,
+      "duracion": 22,
+      "retorno": -11.980301196113157,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 36930,
+      "duracion": 24,
+      "retorno": -11.666748504446426,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 36952,
+      "duracion": 22,
+      "retorno": -6.657632516769974,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 36967,
+      "duracion": 15,
+      "retorno": -2.966695417050934,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37064,
+      "duracion": 97,
+      "retorno": -15.058996815138208,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37083,
+      "duracion": 19,
+      "retorno": -6.147468279369176,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37103,
+      "duracion": 20,
+      "retorno": -7.207121554577442,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37135,
+      "duracion": 32,
+      "retorno": -6.610924955839096,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37157,
+      "duracion": 22,
+      "retorno": -6.1668141223723545,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37177,
+      "duracion": 20,
+      "retorno": -7.0102501576547205,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37282,
+      "duracion": 105,
+      "retorno": -23.401727091996015,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 37310,
+      "duracion": 28,
+      "retorno": -10.855050420105623,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37333,
+      "duracion": 23,
+      "retorno": -9.116872634482664,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37358,
+      "duracion": 25,
+      "retorno": -12.333326768965502,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 37858,
+      "duracion": 500,
+      "retorno": -76.19809866208067,
+      "exito": false,
+      "choque": false
+    },
+    {
+      "paso": 37884,
+      "duracion": 26,
+      "retorno": -15.05826746676253,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 37905,
+      "duracion": 21,
+      "retorno": -8.715600718091515,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37925,
+      "duracion": 20,
+      "retorno": -6.207455046067009,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37949,
+      "duracion": 24,
+      "retorno": -9.781193939960582,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37972,
+      "duracion": 23,
+      "retorno": -9.268713168725577,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 37991,
+      "duracion": 19,
+      "retorno": -6.240164640509278,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38010,
+      "duracion": 19,
+      "retorno": -5.145563398332261,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38048,
+      "duracion": 38,
+      "retorno": -11.242892732845345,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38078,
+      "duracion": 30,
+      "retorno": -8.656839085447,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38097,
+      "duracion": 19,
+      "retorno": -3.82067503914035,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38113,
+      "duracion": 16,
+      "retorno": -4.5709919250366,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38135,
+      "duracion": 22,
+      "retorno": -8.272044016648163,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38153,
+      "duracion": 18,
+      "retorno": -5.955189888147363,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38171,
+      "duracion": 18,
+      "retorno": -5.530035898453743,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38199,
+      "duracion": 28,
+      "retorno": -10.519038346712462,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38226,
+      "duracion": 27,
+      "retorno": -7.420017003231845,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38251,
+      "duracion": 25,
+      "retorno": -7.814303331323119,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38280,
+      "duracion": 29,
+      "retorno": -12.051234479772342,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38371,
+      "duracion": 91,
+      "retorno": -16.83398485974045,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38395,
+      "duracion": 24,
+      "retorno": -8.487270431210838,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38424,
+      "duracion": 29,
+      "retorno": -12.466658344132071,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38458,
+      "duracion": 34,
+      "retorno": -8.64922717907672,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38482,
+      "duracion": 24,
+      "retorno": -9.482986943428674,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38499,
+      "duracion": 17,
+      "retorno": -5.5931949085048105,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38711,
+      "duracion": 212,
+      "retorno": -44.00663001336407,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 38748,
+      "duracion": 37,
+      "retorno": -11.40713622688703,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38789,
+      "duracion": 41,
+      "retorno": -10.921241808752129,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38808,
+      "duracion": 19,
+      "retorno": -5.979711575821516,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38844,
+      "duracion": 36,
+      "retorno": -9.553824049787448,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38870,
+      "duracion": 26,
+      "retorno": -7.070980242076754,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 38909,
+      "duracion": 39,
+      "retorno": -8.084457968769215,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39369,
+      "duracion": 460,
+      "retorno": -63.82380745393212,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39387,
+      "duracion": 18,
+      "retorno": -6.5552210088153915,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39413,
+      "duracion": 26,
+      "retorno": -9.975391850501355,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39441,
+      "duracion": 28,
+      "retorno": -7.601945825024835,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39462,
+      "duracion": 21,
+      "retorno": -7.7930264476139035,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39735,
+      "duracion": 273,
+      "retorno": -50.732559426006766,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 39760,
+      "duracion": 25,
+      "retorno": -8.965128086573394,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39783,
+      "duracion": 23,
+      "retorno": -13.197464080741614,
+      "exito": false,
+      "choque": true
+    },
+    {
+      "paso": 39809,
+      "duracion": 26,
+      "retorno": -10.388918166368558,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39835,
+      "duracion": 26,
+      "retorno": -7.66627668707156,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39853,
+      "duracion": 18,
+      "retorno": -6.516781856579654,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39876,
+      "duracion": 23,
+      "retorno": -9.567637608538542,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39897,
+      "duracion": 21,
+      "retorno": -7.540130775347491,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39911,
+      "duracion": 14,
+      "retorno": -3.4644391369763494,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39936,
+      "duracion": 25,
+      "retorno": -9.417662512056879,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39964,
+      "duracion": 28,
+      "retorno": -8.152865840784093,
+      "exito": true,
+      "choque": false
+    },
+    {
+      "paso": 39995,
+      "duracion": 31,
+      "retorno": -7.211347889130686,
+      "exito": true,
+      "choque": false
+    }
+  ],
+  "paso_mejor": 40000,
+  "validacion_mejor": {
+    "paso": 40000,
+    "exitos": 7,
+    "choques": 3,
+    "agotados": 0,
+    "retorno_medio": -8.741605036056688,
+    "retorno_desviacion": 2.765707302228434,
+    "episodios": [
+      {
+        "semilla": 3000,
+        "pasos": 20,
+        "retorno": -5.497224637850985,
+        "exito": true,
+        "choque": false
+      },
+      {
+        "semilla": 3001,
+        "pasos": 17,
+        "retorno": -5.653911307702918,
+        "exito": true,
+        "choque": false
+      },
+      {
+        "semilla": 3002,
+        "pasos": 23,
+        "retorno": -13.562598284511033,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 3003,
+        "pasos": 26,
+        "retorno": -10.22544582073377,
+        "exito": true,
+        "choque": false
+      },
+      {
+        "semilla": 3004,
+        "pasos": 24,
+        "retorno": -11.155296632464967,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 3005,
+        "pasos": 21,
+        "retorno": -7.228236344815802,
+        "exito": true,
+        "choque": false
+      },
+      {
+        "semilla": 3006,
+        "pasos": 21,
+        "retorno": -10.664616427932579,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 3007,
+        "pasos": 15,
+        "retorno": -4.486381367904569,
+        "exito": true,
+        "choque": false
+      },
+      {
+        "semilla": 3008,
+        "pasos": 24,
+        "retorno": -9.438534533682352,
+        "exito": true,
+        "choque": false
+      },
+      {
+        "semilla": 3009,
+        "pasos": 23,
+        "retorno": -9.503805002967914,
+        "exito": true,
+        "choque": false
+      }
+    ]
+  },
+  "alfa_final": 0.005112940911203623,
+  "segundos": 1031.8763496999745
+}

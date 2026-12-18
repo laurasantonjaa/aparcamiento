@@ -1,81 +1,104 @@
-"""Evalúa un modelo PPO guardado y lo compara con un agente aleatorio continuo."""
+"""Evalúa los modelos PPO con los escenarios del YAML."""
 
-import argparse
 import json
-from pathlib import Path
 import sys
-from time import perf_counter
+from pathlib import Path
 
 import torch
 
 if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from algoritmo2.ppo.algoritmo import ANCHO_PPO, ActorCritico, crear_entorno, evaluar
-from graficas import guardar_grafica_test
+import algoritmo2.ppo.algoritmo as algoritmo
+import algoritmo2.ppo.curriculo as curriculo
+import comun.experimentos as exp
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--modelo", type=Path, help="Por defecto, el mejor modelo de la semilla 7.")
-    parser.add_argument("--episodios", type=int, default=20)
-    parser.add_argument("--semilla-inicial", type=int, default=1000)
-    parser.add_argument("--informe", type=Path, help="Ruta del informe JSON.")
-    parser.add_argument("--mostrar", action="store_true", help="Visualiza la evaluación del PPO.")
-    args = parser.parse_args()
-    if args.modelo is None:
-        resultados = Path(__file__).parent / "resultados"
-        args.modelo = resultados / f"red{ANCHO_PPO}" / "ppo_semilla7_mejor.pt"
-        anterior = resultados / "ppo_semilla7.pt"
-        if not args.modelo.is_file() and anterior.is_file():
-            args.modelo = anterior
-    if args.episodios < 1:
-        parser.error("Usa al menos un episodio.")
-    if args.semilla_inicial < 0:
-        parser.error("La semilla inicial debe ser no negativa.")
-    if not args.modelo.is_file():
-        parser.error(f"No existe el modelo {args.modelo}. Entrénalo con ppo_train.py.")
-
-    print(f"Test PPO | modelo {args.modelo.stem} | {args.episodios} escenarios", flush=True)
-    comienzo = perf_counter()
-    torch.set_num_threads(1)
-    pesos = torch.load(args.modelo, map_location="cpu", weights_only=True)
-    modelo = ActorCritico(
+def cargar_modelo(ruta):
+    """Reconstruye la red de PPO y carga los pesos del modelo guardado."""
+    pesos = torch.load(ruta, map_location="cpu", weights_only=True)
+    # Los pesos guardados indican el ancho de la red y si utiliza la observación relativa.
+    modelo = algoritmo.ActorCritico(
         ancho=pesos["actor.0.weight"].shape[0],
-        actor_transferido="actor.6.weight" in pesos,
         relativo="observacion_relativa" in pesos,
     )
     modelo.load_state_dict(pesos)
-    modelo.eval()
+    return modelo.eval()
 
-    semillas = range(args.semilla_inicial, args.semilla_inicial + args.episodios)
-    env = crear_entorno()
-    try:
-        aleatorio = evaluar(env, None, semillas)
-    finally:
-        env.close()
 
-    env = crear_entorno("human" if args.mostrar else None)
-    try:
-        ppo = evaluar(env, modelo, semillas)
-    finally:
-        env.close()
+def evaluar_modelo(modelo, semillas, giro=None, *, vista=None):
+    """Evalúa un modelo entrenado o un agente aleatorio en los escenarios indicados."""
+    render = vista is not None and vista.activa
+    with algoritmo.crear_entorno("rgb_array" if render else None, offscreen_rendering=render) as env:
+        # En las pruebas de giro podemos iniciar el coche cerca de la plaza con un ángulo máximo fijo.
+        entorno = curriculo.AparcamientoGradual(env, giros=(giro,)) if giro is not None else env
+        return algoritmo.evaluar(entorno, modelo, semillas, vista=vista)
 
-    resumen = {"modelo": str(args.modelo), "aleatorio": aleatorio, "ppo": ppo}
-    sufijo = "" if args.semilla_inicial == 1000 else f"_desde{args.semilla_inicial}"
-    informe = args.informe or args.modelo.with_name(f"evaluacion_{args.modelo.stem}{sufijo}.json")
-    informe.write_text(json.dumps(resumen, indent=2) + "\n", encoding="utf-8")
-    print(f"Resultados guardados en {informe}")
 
-    for nombre, metricas in (("Aleatorio", aleatorio), ("PPO", ppo)):
-        print(f"{nombre} | éxitos {metricas['exitos']}/{args.episodios} | "
-              f"choques {metricas['choques']} | retorno medio {metricas['retorno_medio']:.2f}")
-    guardar_grafica_test(
-        informe.with_suffix(".png"), "PPO", semillas,
-        {nombre: [ep["retorno"] for ep in metricas["episodios"]]
-         for nombre, metricas in (("Aleatorio", aleatorio), (args.modelo.stem, ppo))},
-    )
-    print(f"Tiempo total del test: {perf_counter() - comienzo:.1f} s")
+def main():
+    """Carga los ajustes del YAML y evalúa los modelos PPO."""
+    carpeta, config = exp.cargar_experimento(__file__)
+    prueba = config["test"]
+    seleccion = exp.validar_seleccion(prueba.get("ver_episodios", False))
+
+    giro = prueba.get("giro_inicial")
+    if giro is not None and not 0 < giro <= 180:
+        raise ValueError("El giro inicial debe estar entre 0 y 180 grados, sin incluir 0.")
+    # Todos los modelos se prueban en los mismos escenarios del YAML.
+    semillas = exp.escenarios(prueba)
+    salida = carpeta / config["entrenamiento"]["salida"]
+    # Podemos probar un modelo concreto o todos los mejores modelos del entrenamiento.
+    if prueba["modelo"] is not None:
+        ruta = carpeta / prueba["modelo"]
+        modelos = [{"semilla": None, "modelo": ruta.name}]
+        salida = ruta.parent
+        destino = salida / f"evaluacion_{ruta.stem}.json"
+    else:
+        resumen = salida / "entrenamiento.json"
+        if not resumen.is_file():
+            raise SystemExit(f"Completa ppo_train.py primero: {salida}")
+        entrenamiento = json.loads(resumen.read_text(encoding="utf-8"))
+        modelos = entrenamiento.get("entrenamientos")
+        if modelos is None:
+            # Los entrenamientos antiguos guardaban los mejores modelos con otro nombre.
+            modelos = [{"semilla": semilla, "modelo": f"ppo_semilla{semilla}_mejor.pt"}
+                       for semilla in exp.semillas_entrenamiento(config)]
+        destino = salida / "evaluacion.json"
+
+    if prueba.get("informe"):
+        destino = carpeta / prueba["informe"]
+    elif giro is not None:
+        destino = destino.with_stem(f"{destino.stem}_giro{giro:g}")
+
+    torch.set_num_threads(1)
+    vista = exp.VistaEvaluacion(seleccion == "en_directo")
+    redes = []
+    resultados = []
+    for datos in modelos:
+        ruta = salida / datos["modelo"]
+        if not ruta.is_file():
+            raise ValueError(f"Falta el modelo {ruta}. Entrena primero o indica su ruta en test.modelo.")
+        red = cargar_modelo(ruta)
+        redes.append(red)
+        # Guardamos los resultados del test y la mejor validación de cada modelo.
+        resultados.append({"semilla": datos["semilla"], "modelo": datos["modelo"],
+                           "validacion_mejor": datos.get("validacion_mejor"),
+                           **evaluar_modelo(red, semillas, giro, vista=vista)})
+
+    # Comparamos los modelos con un agente aleatorio probado en esos mismos escenarios.
+    metadatos = {"giro_maximo_grados": giro} if giro is not None else None
+    exp.guardar_evaluacion(destino, "PPO", semillas, evaluar_modelo(None, semillas, giro),
+                       resultados, resumen_terminal=True, metadatos=metadatos)
+
+    def reproducir(indice, semilla, *, aparco=False):
+        """Vuelve a ejecutar un episodio del modelo y la semilla indicados."""
+        datos = modelos[indice]
+        nombre = datos["modelo"] if datos["semilla"] is None else f"semilla {datos['semilla']}"
+        resultado = " | aparcó" if aparco else ""
+        print(f"Abriendo episodio 2D | modelo {nombre} | escenario {semilla}{resultado}", flush=True)
+        evaluar_modelo(redes[indice], [semilla], giro, vista=exp.VistaEvaluacion(True))
+
+    exp.reproducir_resultados(seleccion, resultados, reproducir)
 
 
 if __name__ == "__main__":

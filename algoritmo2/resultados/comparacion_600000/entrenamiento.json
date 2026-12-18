@@ -1,0 +1,84 @@
+{
+  "configuracion": {
+    "entrenamiento": {
+      "salida": "resultados/comparacion_600000",
+      "semillas": [
+        7,
+        17,
+        27
+      ],
+      "pasos": 600000,
+      "duracion": 20
+    },
+    "ppo": {
+      "ancho": 128,
+      "gamma": 0.99,
+      "relativo": true,
+      "recompensa_progreso": true,
+      "bonus": 10,
+      "curriculo": false,
+      "curriculo_giro": false,
+      "peso_orientacion": 0.0,
+      "her": false,
+      "iniciar_desde_sac": null,
+      "normalizar_ventajas": false,
+      "kl_objetivo": null
+    },
+    "validacion": {
+      "cada_pasos": 10240,
+      "semilla_inicial": 2000,
+      "episodios": 5
+    },
+    "test": {
+      "modelo": null,
+      "semilla_inicial": 1000,
+      "episodios": 20,
+      "giro_inicial": null,
+      "ver_episodios": false
+    }
+  },
+  "entrenamientos": [
+    {
+      "semilla": 7,
+      "modelo": "semilla_7/modelo_mejor.pt",
+      "modelo_final": "semilla_7/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 573440,
+        "retorno_medio": -9.272860569956546,
+        "exitos": 5,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": true
+      },
+      "segundos": 7555.3606568000105
+    },
+    {
+      "semilla": 17,
+      "modelo": "semilla_17/modelo_mejor.pt",
+      "modelo_final": "semilla_17/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 593920,
+        "retorno_medio": -17.042405755856283,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 1,
+        "seleccionado": true
+      },
+      "segundos": 24806.25923560001
+    },
+    {
+      "semilla": 27,
+      "modelo": "semilla_27/modelo_mejor.pt",
+      "modelo_final": "semilla_27/modelo_final.pt",
+      "validacion_mejor": {
+        "paso": 593920,
+        "retorno_medio": -61.162960514477746,
+        "exitos": 4,
+        "episodios": 5,
+        "choques": 0,
+        "seleccionado": true
+      },
+      "segundos": 4196.454229599971
+    }
+  ]
+}

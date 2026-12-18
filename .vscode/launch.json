@@ -2,40 +2,6 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Entrenar PPO desde cero (currículo)",
-      "type": "debugpy",
-      "request": "launch",
-      "module": "algoritmo2.ppo_train",
-      "args": [
-        "--curriculo",
-        "--pasos",
-        "120000"
-      ],
-      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
-    },
-    {
-      "name": "Ver PPO desde cero (ventana 2D)",
-      "type": "debugpy",
-      "request": "launch",
-      "module": "algoritmo2.ppo_test",
-      "args": [
-        "--modelo",
-        "algoritmo2/resultados/curriculo_red128/ppo_semilla7_mejor.pt",
-        "--episodios",
-        "1",
-        "--semilla-inicial",
-        "2000",
-        "--informe",
-        "algoritmo2/resultados/curriculo_red128/demo_ppo_semilla7.json",
-        "--mostrar"
-      ],
-      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
-      "console": "integratedTerminal",
-      "cwd": "${workspaceFolder}"
-    },
-    {
       "name": "Entrenar DQN",
       "type": "debugpy",
       "request": "launch",
@@ -45,7 +11,7 @@
       "cwd": "${workspaceFolder}"
     },
     {
-      "name": "Evaluar DQN (ventana 2D)",
+      "name": "Evaluar DQN",
       "type": "debugpy",
       "request": "launch",
       "module": "algoritmo1.dqn_test",
@@ -54,19 +20,73 @@
       "cwd": "${workspaceFolder}"
     },
     {
-      "name": "Ver aparcamiento (acciones aleatorias)",
+      "name": "Entrenar SAC",
       "type": "debugpy",
       "request": "launch",
-      "program": "${workspaceFolder}/aleatorio.py",
+      "module": "algoritmo3.sac_train",
       "python": "${workspaceFolder}/.venv/Scripts/python.exe",
       "console": "integratedTerminal",
       "cwd": "${workspaceFolder}"
     },
     {
-      "name": "Ver aparcamiento (control manual)",
+      "name": "Entrenar PPO",
       "type": "debugpy",
       "request": "launch",
-      "program": "${workspaceFolder}/manual.py",
+      "module": "algoritmo2.ppo_train",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Evaluar PPO",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "algoritmo2.ppo_test",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Evaluar SAC",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "algoritmo3.sac_test",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Ver aparcamiento (aleatorio discreto)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "demostraciones.aleatorio_discreto",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Ver aparcamiento (aleatorio continuo)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "demostraciones.aleatorio_continuo",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Ver aparcamiento (manual discreto)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "demostraciones.manual_discreto",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Ver aparcamiento (manual continuo)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "demostraciones.manual_continuo",
       "python": "${workspaceFolder}/.venv/Scripts/python.exe",
       "console": "integratedTerminal",
       "cwd": "${workspaceFolder}"

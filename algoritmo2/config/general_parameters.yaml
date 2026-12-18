@@ -1,0 +1,42 @@
+# Rutas relativas a algoritmo2/.
+# Referencia: ppo_juanjo_semilla17, 18/20 en el test.
+entrenamiento:
+  salida: resultados/comparacion_600000
+  semillas: [7, 17, 27]
+  pasos: 600000
+  duracion: 20
+
+ppo:
+  ancho: 128
+  gamma: 0.99
+  # true usa las coordenadas relativas a la plaza. El currículo también las activa.
+  relativo: true
+  recompensa_progreso: true
+  bonus: 10
+  # true empieza con situaciones sencillas y requiere recompensa_progreso: false.
+  curriculo: false
+  # true activa el currículo que aumenta el ángulo de giro inicial.
+  curriculo_giro: false
+  # Peso adicional de la mejora de orientación, solo disponible con currículo.
+  peso_orientacion: 0.0
+  # true normaliza las ventajas. Con currículo se aplica siempre.
+  normalizar_ventajas: false
+  # null desactiva el límite KL. Un valor positivo limita los cambios de la política.
+  kl_objetivo: null
+
+validacion:
+  cada_pasos: 10240
+  semilla_inicial: 2000
+  episodios: 5
+
+test:
+  # null prueba los mejores modelos de la ejecución.
+  modelo: null
+  # null usa el nombre de informe predeterminado.
+  informe: null
+  semilla_inicial: 1000
+  episodios: 20
+  # null usa los escenarios originales. Un número indica el giro máximo inicial en grados.
+  giro_inicial: null
+  # false, true, en_directo, una semilla de escenario o una lista de semillas.
+  ver_episodios: false

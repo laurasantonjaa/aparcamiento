@@ -1,0 +1,302 @@
+{
+  "modelo": "actor_mejor.pt",
+  "paso_modelo": 40000,
+  "aleatorio": {
+    "exitos": 0,
+    "choques": 20,
+    "agotados": 0,
+    "retorno_medio": -45.01041097418634,
+    "retorno_desviacion": 26.806742147329757,
+    "episodios": [
+      {
+        "semilla": 4000,
+        "pasos": 72,
+        "retorno": -36.05925578461407,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4001,
+        "pasos": 73,
+        "retorno": -34.644478738142546,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4002,
+        "pasos": 156,
+        "retorno": -96.83091349400542,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4003,
+        "pasos": 191,
+        "retorno": -108.18301800016008,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4004,
+        "pasos": 58,
+        "retorno": -34.748987010733494,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4005,
+        "pasos": 48,
+        "retorno": -24.508797593069875,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4006,
+        "pasos": 43,
+        "retorno": -23.14486925453444,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4007,
+        "pasos": 35,
+        "retorno": -23.365006424070266,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4008,
+        "pasos": 228,
+        "retorno": -101.95954417979509,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4009,
+        "pasos": 52,
+        "retorno": -21.810350476145395,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4010,
+        "pasos": 33,
+        "retorno": -16.824167804934525,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4011,
+        "pasos": 60,
+        "retorno": -35.17312736418891,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4012,
+        "pasos": 55,
+        "retorno": -27.049367074077345,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4013,
+        "pasos": 75,
+        "retorno": -36.411756119685656,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4014,
+        "pasos": 134,
+        "retorno": -64.16513403681277,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4015,
+        "pasos": 54,
+        "retorno": -29.13961140270455,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4016,
+        "pasos": 94,
+        "retorno": -41.875995305459845,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4017,
+        "pasos": 120,
+        "retorno": -55.39473948002692,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4018,
+        "pasos": 68,
+        "retorno": -33.74038142726465,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4019,
+        "pasos": 85,
+        "retorno": -55.178718513300964,
+        "exito": false,
+        "choque": true
+      }
+    ]
+  },
+  "sac": {
+    "exitos": 0,
+    "choques": 19,
+    "agotados": 1,
+    "retorno_medio": -18.59374567848416,
+    "retorno_desviacion": 33.78165459517735,
+    "episodios": [
+      {
+        "semilla": 4000,
+        "pasos": 16,
+        "retorno": -12.008734123906386,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4001,
+        "pasos": 16,
+        "retorno": -11.399943265533885,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4002,
+        "pasos": 16,
+        "retorno": -13.077207447012704,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4003,
+        "pasos": 21,
+        "retorno": -13.909347075575571,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4004,
+        "pasos": 15,
+        "retorno": -11.387426650330536,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4005,
+        "pasos": 16,
+        "retorno": -9.920060662874223,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4006,
+        "pasos": 15,
+        "retorno": -9.873715062707506,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4007,
+        "pasos": 16,
+        "retorno": -9.818592966096908,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4008,
+        "pasos": 15,
+        "retorno": -10.637592121420225,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4009,
+        "pasos": 18,
+        "retorno": -10.406729870097124,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4010,
+        "pasos": 500,
+        "retorno": -165.7346815624864,
+        "exito": false,
+        "choque": false
+      },
+      {
+        "semilla": 4011,
+        "pasos": 15,
+        "retorno": -8.933525089194022,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4012,
+        "pasos": 17,
+        "retorno": -9.883070155529984,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4013,
+        "pasos": 16,
+        "retorno": -9.845433569153672,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4014,
+        "pasos": 18,
+        "retorno": -9.283966642834422,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4015,
+        "pasos": 16,
+        "retorno": -10.794152812982801,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4016,
+        "pasos": 17,
+        "retorno": -11.081954409768988,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4017,
+        "pasos": 17,
+        "retorno": -11.08224212118155,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4018,
+        "pasos": 15,
+        "retorno": -9.68183496577001,
+        "exito": false,
+        "choque": true
+      },
+      {
+        "semilla": 4019,
+        "pasos": 15,
+        "retorno": -13.114702995226317,
+        "exito": false,
+        "choque": true
+      }
+    ]
+  }
+}

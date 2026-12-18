@@ -1,0 +1,30 @@
+# Rutas relativas a algoritmo1/.
+entrenamiento:
+  salida: resultados/comparacion_600000
+  semillas: [7, 17, 27]
+  pasos: 600000
+
+dqn:
+  hidden_layer_sizes: [64, 64]
+  learning_rate_init: 0.0005
+  gamma: 0.99
+  epsilon_inicial: 1.0
+  epsilon_final: 0.1
+  tam_memoria: 6000
+  tam_lote: 32
+  frecuencia_red_objetivo: 128
+  estado_relativo: false
+  penalizacion_choque: -10
+
+validacion:
+  cada_pasos: 10240
+  semilla_inicial: 2000
+  episodios: 5
+
+test:
+  modelo: null
+  semilla_inicial: 1000
+  episodios: 20
+  penalizacion_choque: -5
+  ver_episodios: false # false, true, en_directo, una semilla de escenario o una lista de semillas.
+  diagnostico: false
